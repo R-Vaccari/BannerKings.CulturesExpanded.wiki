@@ -236,3 +236,15 @@ The Aserai are the principal inhabitants of the Nahasa, the Bronze Desert, in th
 **Preacher locations:** Villages, Castles, Towns.  
 
 
+### (Planned) Darshi
+
+### (Planned) Osrickin
+
+### (Planned) Swadia
+
+### (Planned) Rhodok
+
+### (Planned) Kanic
+
+### (Planned) Siri
+
