@@ -123,6 +123,53 @@ The first Vlandians arrived from overseas, mercenaries and adventurers, speaking
 **Preacher locations:** Villages, Towns.
 
 
+### Sturgian
+The Sturgians come from the northern woods, just south of the icy Byalic Sea. For centuries they lived an isolated existence in the dark forests, their numbers kept in check by the deadly winters. But as the Empire expanded to fill out the Calradian continent, traders ventured into the woods in search of honey, bog iron, and most of all fur. Great towns sprung up on the network of bays and lakes that joined the Sturgian lands to the outside world, attracting fortune-seekers from the coast, the steppes, and the Nordlands. The princes and boyars of this land have now begun to turn their eyes outward, earning themselves for a reputation for their warlike approach to business and their businesslike approach to war.
+
+
+#### Realm
+***Sturgiske Knyazivstvo***
+- Government: Tribal
+- Succession: Tribal Elective
+- Inheritance: Seniority
+- Gender Law: Agnatic
+
+#### Society
+- Emperor: Knyaz Polnoti/Knyaginya Polnoti
+- King: Velikiy Knyaz/Velikaya Knyaginya
+- Prince: Knyaz/Knyaginya
+- Duke: Knyaz/Knyaginya
+- Count: Boyar/Boyarina
+- Baron: Voivode/Voivodina
+- Lord: Gospodin/Gospoda
+- Knight: Druzhinnik/Druzhinnica
+- Nobles: Dvorjáne
+- Artisans: Remisnyky
+- Tenants: Smerdy
+- Serfs: Kholops
+- Slaves: Thralls
+
+
+#### Religion
+![Imgur](https://imgur.com/FBabYVU.jpg)  
+**Faithful:** Sturgian notables, Kuloving, Togaroving, Vezhoving, Ubroving, Kostoroving, Lake Rats.  
+**Preacher locations:** Villages.  
+
+
+### Vakken
+The Vakken are masters of the forest, having inhabited the Ircaran woods and the regions around the Chertyg mountains for thousands of years. All this time they have lived in a quasi-isolationist state, if not for their occasional clashes or cooperation with the Sturgians, their closest kin outside the Vakken tribes. Similarly, they have both trade and warred with the Junme, who alawys arrive suddenly on their longships, rarely making it clear if their intent is trading or pillaging. Yet, the Junme and any other raiders have never conquered the deep woods, where they instead have a history of being butchered by Vakken natives. To this day, the Vakken live mostly in isolation, sometimes with groups and representatives in Sturgian towns and villages, who think of them as a fierce, close-knit group.
+
+
+
+#### Society
+
+
+#### Religion
+![Imgur](https://imgur.com/mDuluDb.jpg)  
+**Faithful:** All Vakken, Forest People.  
+**Preacher locations:** Villages.
+
+
 ### Devseg
 The tribes that live in the great sea of grass east of the Empire have many names: Nachaghan, Arkits, Khergits, Karakhergits. Outsiders, however, usually refer to them collectively as the Khuzaits, after the clan that in the last two generations forged them into a conquering army. When Urkhun the Great accepted the surrender of the trading cities on the edge of the steppe, he ordered his noyans to give up their wandering lifestyle. They were given fiefs and money to build fortresses, and encouraged to turn local farmers into their tenants. Yet the tribes of the Khuzait confederacy still retain many of their nomadic traditions, and felt yurt tents stand next to mud-brick towers in settlements that are half-village, half-encampment.
 
@@ -188,17 +235,4 @@ The Aserai are the principal inhabitants of the Nahasa, the Bronze Desert, in th
 **Faithful:** All Nahawasi.  
 **Preacher locations:** Villages, Castles, Towns.  
 
-
-### Vakken
-The Vakken are masters of the forest, having inhabited the Ircaran woods and the regions around the Chertyg mountains for thousands of years. All this time they have lived in a quasi-isolationist state, if not for their occasional clashes or cooperation with the Sturgians, their closest kin outside the Vakken tribes. Similarly, they have both trade and warred with the Junme, who alawys arrive suddenly on their longships, rarely making it clear if their intent is trading or pillaging. Yet, the Junme and any other raiders have never conquered the deep woods, where they instead have a history of being butchered by Vakken natives. To this day, the Vakken live mostly in isolation, sometimes with groups and representatives in Sturgian towns and villages, who think of them as a fierce, close-knit group.
-
-
-
-#### Society
-
-
-#### Religion
-![Imgur](https://imgur.com/mDuluDb.jpg)  
-**Faithful:** All Vakken.  
-**Preacher locations:** Villages.
 
