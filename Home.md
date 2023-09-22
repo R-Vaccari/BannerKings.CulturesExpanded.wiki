@@ -309,3 +309,8 @@ The Aserai are the principal inhabitants of the Nahasa, the Bronze Desert, in th
 
 ### (Planned) Siri
 
+## Credits
+- Basileus: Developer, dialogue, religion and culture creation
+- Lordflash: Chief lore researcher, dialogue, religion and culture creation
+- BrianYaksha: Creation of Amra Ollamh, Code of Asera and Darusosian Martyrdom religions
+
