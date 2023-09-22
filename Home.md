@@ -156,6 +156,29 @@ The Sturgians come from the northern woods, just south of the icy Byalic Sea. Fo
 **Preacher locations:** Villages.  
 
 
+### Junme
+#### Society
+- Emperor: Storkungen/Riksdrottning
+- King: Konung/Drottning
+- Prince: Fursteson/Furstedatter
+- Duke: Riksjarl/Rikshaerskarinna
+- Count: Jarl/Haerskarinna
+- Baron: Aedling/Drott
+- Lord: Hoevding
+- Knight: Vaepnare/Vaepnarinna
+- Nobles:
+- Artisans: Smithar
+- Tenants: Karlar
+- Serfs: Leysingjar
+- Slaves: Thraelar
+
+
+#### Religion
+![Imgur](https://imgur.com/fNQiwvB.jpg)  
+**Faithful:** All Junme, Gundaroving, Vagiroving, Ormidoving, Isyaroving, Skolderbroda, a few Sturgian notables.  
+**Preacher locations:** Villages.  
+
+
 ### Vakken
 The Vakken are masters of the forest, having inhabited the Ircaran woods and the regions around the Chertyg mountains for thousands of years. All this time they have lived in a quasi-isolationist state, if not for their occasional clashes or cooperation with the Sturgians, their closest kin outside the Vakken tribes. Similarly, they have both trade and warred with the Junme, who alawys arrive suddenly on their longships, rarely making it clear if their intent is trading or pillaging. Yet, the Junme and any other raiders have never conquered the deep woods, where they instead have a history of being butchered by Vakken natives. To this day, the Vakken live mostly in isolation, sometimes with groups and representatives in Sturgian towns and villages, who think of them as a fierce, close-knit group.
 
@@ -234,17 +257,6 @@ The Aserai are the principal inhabitants of the Nahasa, the Bronze Desert, in th
 ![Imgur](https://imgur.com/QeRqQnD.jpg)  
 **Faithful:** All Nahawasi.  
 **Preacher locations:** Villages, Castles, Towns.  
-
-### Junme
-#### Society
-- Emperor: Storkungen/Riksdrottning
-- King: Konung/Drottning
-- Prince: Fursteson/Furstedatter
-- Duke: Riksjarl/Rikshaerskarinna
-- Count: Jarl/Haerskarinna
-- Baron: Aedling/Drott
-- Lord: Hoevding
-- Knight: Vaepnare/Vaepnarinna
 
 
 
