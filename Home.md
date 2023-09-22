@@ -184,7 +184,21 @@ The Aserai are the principal inhabitants of the Nahasa, the Bronze Desert, in th
 
 
 #### Religion
-![Imgur](https://imgur.com/QeRqQnD.jpg) 
+![Imgur](https://imgur.com/QeRqQnD.jpg)  
 **Faithful:** All Nahawasi.  
-**Preacher locations:** Villages, Castles, Towns.
+**Preacher locations:** Villages, Castles, Towns.  
+
+
+### Vakken
+The Vakken are masters of the forest, having inhabited the Ircaran woods and the regions around the Chertyg mountains for thousands of years. All this time they have lived in a quasi-isolationist state, if not for their occasional clashes or cooperation with the Sturgians, their closest kin outside the Vakken tribes. Similarly, they have both trade and warred with the Junme, who alawys arrive suddenly on their longships, rarely making it clear if their intent is trading or pillaging. Yet, the Junme and any other raiders have never conquered the deep woods, where they instead have a history of being butchered by Vakken natives. To this day, the Vakken live mostly in isolation, sometimes with groups and representatives in Sturgian towns and villages, who think of them as a fierce, close-knit group.
+
+
+
+#### Society
+
+
+#### Religion
+![Imgur](https://imgur.com/mDuluDb.jpg)  
+**Faithful:** All Vakken.  
+**Preacher locations:** Villages.
 
