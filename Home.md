@@ -235,14 +235,63 @@ The Aserai are the principal inhabitants of the Nahasa, the Bronze Desert, in th
 **Faithful:** All Nahawasi.  
 **Preacher locations:** Villages, Castles, Towns.  
 
+### Junme
+#### Society
+- Emperor: Storkungen/Riksdrottning
+- King: Konung/Drottning
+- Prince: Fursteson/Furstedatter
+- Duke: Riksjarl/Rikshaerskarinna
+- Count: Jarl/Haerskarinna
+- Baron: Aedling/Drott
+- Lord: Hoevding
+- Knight: Vaepnare/Vaepnarinna
+
+
 
 ### (Planned) Darshi
+#### Society
+- Emperor: Shahanshah
+- King: Shah
+- Prince: Shahzada/Shahdokht
+- Duke: Shahrab 
+- Count: Marzoban
+- Baron: Argbadh
+- Lord: Masmughan
+- Knight: Aswar
 
 ### (Planned) Osrickin
 
 ### (Planned) Swadia
+- Emperor: Koenig/Koenigin
+- King: Pfalsgrave/Pfalsgravine
+- Prince: Herzoge/Herzogin
+- Duke: Margrave/Margravine
+- Count: Landsgrave/Landsgravine
+- Baron: Burgward
+- Lord: Landsherr/Landsfrau
+- Knight: Herr
 
 ### (Planned) Rhodok
+
+### (Planned) Balion
+#### Society
+- King: Sea King
+- Prince: Aetheling/Aethelinge
+- Duke: Earl/High Lady
+- Count: Thegn
+- Baron: High Reeve
+- Lord: Lord/Lady
+- Knight: Cniht
+
+### (Planned) Geroia
+- Emperor: Arciduce/Arciduca
+- King: Conte Supplicante/Contesa Supplicante
+- Prince: Aetheling/Aethelinge
+- Duke: Ducate/Ducata
+- Count: Marquese/Marquesa
+- Baron: Giudicate/Giudicata
+- Lord: Capitaine/Capitana
+- Knight: Seigneur/Seigneura
 
 ### (Planned) Kanic
 
