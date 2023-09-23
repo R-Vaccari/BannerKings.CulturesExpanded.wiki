@@ -266,7 +266,6 @@ The Aserai are the principal inhabitants of the Nahasa, the Bronze Desert, in th
 - Count: Bris/Bria (Briadón)
 - Baron: Dizis/Diza (Dizadón)
 - Lord: Buris/Iltea (Dentudón)
-- Knight: Aswar 
 
 ### (Planned) Laconian  
 
@@ -308,7 +307,7 @@ The Aserai are the principal inhabitants of the Nahasa, the Bronze Desert, in th
 ### (Planned) Geroia
 - Emperor: Arciduce/Arciduca
 - King: Conte Supplicante/Contesa Supplicante
-- Prince: Aetheling/Aethelinge
+- Prince: Principe/Principessa
 - Duke: Ducate/Ducata
 - Count: Marquese/Marquesa
 - Baron: Giudicate/Giudicata
