@@ -259,6 +259,16 @@ The Aserai are the principal inhabitants of the Nahasa, the Bronze Desert, in th
 **Preacher locations:** Villages, Castles, Towns.  
 
 
+### (Planned) Palaic
+- King: Rézas/Rézina (Rézasdón)
+- Prince: Rézaskenthas
+- Duke: Paradysnat (Gavasdón)
+- Count: Bris/Bria (Briadón)
+- Baron: Dizis/Diza (Dizadón)
+- Lord: Buris/Iltea (Dentudón)
+- Knight: Aswar 
+
+### (Planned) Laconian  
 
 ### (Planned) Darshi
 #### Society
