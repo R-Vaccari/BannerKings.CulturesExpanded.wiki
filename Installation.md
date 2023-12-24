@@ -21,7 +21,7 @@ Bannerlord: 1.2.7
 # Steps
 1. Install the dependencies **ACCORDING TO EACH OF THEIR OWN INSTRUCTIONS**;
 2. Order them by the order presented;
-3. Install the BKCE MAP ASSETS provided in the page:   
+3. Install the **BKCE MAP ASSETS** provided in the mod's download page:   
 3.1. Extract the zip: You should have 2 directories, `SceneEditData` and `SceneObj`;   
 3.2. Move them to your `\Modules\BannerKings.CulturesExpanded\` installation. This means both directories **GO ALONGSIDE** existing directories such as `ModuleData`.   
 4. **DISABLE RBM TROOPS MODULE** inside the Main menu.
