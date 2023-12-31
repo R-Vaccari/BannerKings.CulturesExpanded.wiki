@@ -12,9 +12,15 @@ There are many questionable decisions within the vanilla map. BKCE map addresses
 ## Example: Battania rearrangement
 Battanian fiefs were incredibly badly arranged, with paths criss-crossing each other and no clear sense of organization. Many village production choices were also very questionable: a SILK village completely out of place, no cattle villages to be seen, villages extremely close to each other, and so on.   
 
-![Imgur](https://i.imgur.com/X2nypVE.jpg)   
-![Imgur](https://i.imgur.com/ZMEbVSE.jpg)   
+<img src="https://i.imgur.com/X2nypVE.jpg" alt="drawing" width="700"/>   
+<img src="https://i.imgur.com/ZMEbVSE.jpg" alt="drawing" width="700"/>   
 
+
+## Example: Castles
+All castles are in the process of being named and described uniquely. This means that rather than soulless "X Castle", they will be just as unique as in any town, making them quite a bit more interesting. Many are also being rearranged to fit better positions strategically and logically.
+
+<img src="https://i.imgur.com/L65lwKf.jpg" alt="drawing" width="700"/>   
+<img src="https://i.imgur.com/04iK99s.jpg" alt="drawing" width="700"/>   
 
 
 
@@ -27,10 +33,8 @@ On top of all those changes, a ton of brand new content is added to the map. Thi
 - Addition of some detailing, such as aqueducts and missing ports, for a prettier map. However this had to be stopped as we reached the limit of props on the map. This as told to TaleWorlds. You can see if they will do anything here : https://forums.taleworlds.com/index.php?threads/map-entity-limit.460994/#post-9887478 ;
 - Warband inspired additions, mainly in Vlandia region.
 
-## Example: Darshi expansion
+## Example: Darshi expansion   
+<img src="https://i.imgur.com/kSQ2fqP.jpg" alt="drawing" width="700"/>    
 
-![Imgur](https://i.imgur.com/kSQ2fqP.jpg)
-
-## Example: Western Peninsula and Isles expansion
-
-![Imgur](https://i.imgur.com/VHnWvNN.jpg)
+## Example: Western Peninsula and Isles expansion   
+<img src="https://i.imgur.com/VHnWvNN.jpg" alt="drawing" width="700"/>    
