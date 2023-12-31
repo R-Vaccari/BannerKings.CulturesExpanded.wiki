@@ -22,6 +22,11 @@ All castles are in the process of being named and described uniquely. This means
 <img src="https://i.imgur.com/L65lwKf.jpg" alt="drawing" width="700"/>   
 <img src="https://i.imgur.com/04iK99s.jpg" alt="drawing" width="700"/>   
 
+## Example: Aserai rearrangement
+Another example of questionable positions are the Aserai fiefs. Despite occupying a desert, Aserai fiefs are neatly, homogenously placed. Of course, for artificial gameplay balance, at the cost of immersion, logic and lore. They were largely reworked to be close to water sources, preferably fresh water, as well as green farmable land. For example: there is a large,  beaming oasis within Aserai territory. Guess how many fiefs are situated next to it? That's the correct guess: none. Instead, they are in the desert, just a little short of being close enough to drinkable water. Sanala, a major city, was right next to the sea connection of the Damar (the Aserai river), yet not close enough to look like it could actually make use of it. And many other cases like this, all fixed.      
+<img src="https://i.imgur.com/lyur4mE.jpg" alt="drawing" width="700"/>   
+
+
 
 
 # New Content
