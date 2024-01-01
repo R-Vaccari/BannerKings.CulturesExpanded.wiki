@@ -31,3 +31,4 @@ Bannerlord: 1.2.8
 ![Imgur](https://i.imgur.com/TSvGZfe.png) (BKCE module with map - HOW IT MUST BE)      
 4. **DISABLE RBM TROOPS MODULE** inside the Main menu.   
 5. **DISABLE RBM TOURNAMENTS** inside the Main menu.
+6. **ENABLE RBM COMBAT MODULE** inside the Main menu.
