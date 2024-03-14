@@ -267,7 +267,7 @@ The Vakken are tribes natural to the Ircaran Wildlands, close by the Kachyar pen
 - **Lord** 
    - _Johtaja_
    - _Johtajatar_ (female)
-   - _Haimo_ (plural)
+   - _Haimo_ (territory)
 - **Knight** 
    - _Seuralainen_
    - _Seuralainen_ (female)
@@ -441,6 +441,58 @@ The Biscan Isles have long been colonized by the Calradoi, not long after the fo
 ![Imgur](https://imgur.com/I0s4uRI.jpg)  
 **Faithful:** Diktatoría ton Calradoi nobility and some notables. Legion of the betrayed.  
 **Preacher locations:** Villages, Castles, Towns.  
+
+</details>
+
+## Derwyddol
+<details>
+  <summary>Cultures</summary>
+
+### Battaneid
+The misty hills of north-western Calradia are dominated by the Battaniaid clans, the original inhabitants of much of the continent. Here they still practice their old beliefs: heroes of yore, river nymphs and sacred lakes that are portals to the divine world, such are the beliefs passed on by the Battaneid druids for generations. Their hilltop fortresses have born witness to countless wars fought to resist outside invaders: first the Empire's legions, and more recently the rising Sturgiski and Wilunding kingdoms. The Battaniaid clans often fought each other, each declaring themselves kings of their glen and hill. Yet, with the advent of such neighboring kingdoms, the clans have organized themselves into a high-kingdom: rather than various independent kings, now each king swears fealty to a high-king. Though this system can not satisfy every of their kings, the elected high-kings have preserved what little land the Battanaidd hold still. In addition, the Battanaidd are masters of the longbow, the night raid, the sudden wild charge out of the woods. They idolise valour, but especially like it when mixed with a bit of mischief - the cattle thief who can whisk an entire herd into the fog; the champion who dines with a rival tribe, and, regaling his hosts with an anecdote of battle, produces from his bag the skull of one of their kinsmen that he took as a souvenir.
+
+#### Society
+- **Emperor** 
+   - _Pendreic_
+   - _Pendreices_ (female)
+   - _Pendreiciaeth_ (territory)
+- **King** 
+   - _Uchelbrenhin_ 
+   - _Uchelbrenhines_ (female)
+   - _Uchelbrenhinaeth_ (territory)
+- **Prince** 
+   - _Pendewic_
+   - _Pendewices_ (female)
+   - _Pendewiciaidd_ (plural)
+- **Duke** 
+  - _Brenhin_ 
+  - _Brenhines_ (female) 
+  - _Brenhinaeth_ (plural)
+- **Count**
+  - _Tywysauc_ 
+  - _Tywysoces_ (female) 
+  - _Tywysauciaeth_ (territory)
+- **Baron** 
+  - _Teyrn_ 
+  - _Teyrnes_ (female) 
+  - _Teyrnas_ (territory)
+- **Lord** 
+   - _Arglwyt_
+   - _Arglwytes_ (female)
+   - _Arglwydiaeth_ (territory)
+- **Knight** 
+   - _Fiann_
+   - _Fiannes_ (female)
+   - _Fianna_ (plural)
+
+</details>
+
+<details>
+  <summary>Faiths</summary>
+  
+![Imgur](https://imgur.com/YI3D44r.jpg)  
+**Faithful:** All Battanians.  
+**Preacher locations:** Villages.
 
 </details>
 
