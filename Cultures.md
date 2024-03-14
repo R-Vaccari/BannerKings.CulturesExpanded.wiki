@@ -257,21 +257,21 @@ The Vakken are tribes natural to the Ircaran Wildlands, close by the Kachyar pen
   - _Ruhtinatar_ (female) 
   - _Ruhtinaskunta_ (territory)
 - **Count**
-   - _Bojárin_
-   - _Bojarýnja_ (female)
-   - _Bojárstvo_ (territory)
-- **Baron** 
    - _Kreivi_
    - _Kreivatar_ (female)
    - _Kreivikunta_ (territory)
-- **Lord** 
+- **Baron** 
    - _Vapaaherra_
    - _Vapaaherratar_ (female)
    - _Vapaaherrakunta_ (territory)
-- **Knight** 
+- **Lord** 
    - _Johtaja_
    - _Johtajatar_ (female)
    - _Haimo_ (plural)
+- **Knight** 
+   - _Seuralainen_
+   - _Seuralainen_ (female)
+   - _Seuralaiset_ (plural)
 </details>
 
 <details>
