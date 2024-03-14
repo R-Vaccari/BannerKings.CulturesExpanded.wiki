@@ -8,7 +8,7 @@
   
 ### Osrickin
 Claiming themselves the descendants of Osric Iron-Arm, the Osrickin are one the largest Wilunding tribes that migrated from west-over-seas. Among the original tribes, the Osrickin hold the greatest sway, represented by Derthert dey Meroc, who styles himself 'King of all the Wilunding' - a comfortable lie. Theirs is also the tradition of horsemanship and gallantry, which they hold highest amongst the original tribes. The Osrickin, having consolidated power over the Calradoi, were at the vanguard of reorganizing their kingdom into a feudal, organized structure, rather than a confederation of squabbling tribes. Such ideas were taken from the conquered Calradoi institutions and nobility, many of whom intermarried with the newly-settling Wilunding families - an easier choice than being butchered. Such mixing created a culture and language distinctively divergent from their original Wilunding origins. For relegating the other tribes to inferior positions, as well as their increasingly Calradoi-like tendencies, other Wilunding tribes accuse the Osrickin of betraying tradition, and claim their lineage a farse.   
-### Society
+#### Society
 - **Emperor:** 
    - _Emperere_
    - _Emperesse_ (female)
@@ -44,7 +44,7 @@ Claiming themselves the descendants of Osric Iron-Arm, the Osrickin are one the 
 
 ### Swadisch
 The second largest Wilunding tribe to settle in Western Calradia, the Swadisch have marked their presence ever since the first Wilunding incursions. Among the notable Wilunding warlords counts Oca, a patron of Swadisch belief and tradition. The Swadisch respect rulership, but value their autonomy: to be lord or lady of his or her castle is what every Swadisch desires, for they distinctively do not discriminate women as family heads. Horsemanship is at the core of their tradition, as in most Wilunding cultures, as well as industriousness: Swadisch craftsmen find no match among other tribes. Many among the Swadisch nobility feel repressed by their Osrickin overlords, causing many a revolt in hopes of increased Swadisch influence.    
-### Society
+#### Society
 - **Emperor:** 
    - _Fronenant_
    - _Fronenantin_ (female)
@@ -80,7 +80,7 @@ The second largest Wilunding tribe to settle in Western Calradia, the Swadisch h
 
 ### Rhodok
 Hailing from west-over-seas, the Rhodok count amongst the Wilunding tribes that settled in Western Calradia, though the least influential of them. Few Rhodok families were granted sizable holdings, and none of the original warlords count amongst the Rhodok. Of all other Wilunding tribes, the Swadisch are who they share most kinship. Swadisch and Rhodok often work in tandem, though that usually means the Swadisch lead, and the Rhodok follow. Unlike most Wilunding, the Rhodok hold no particular love for horsemanship, a custom others find queer. Nevertheless, though not numerous, the Rhodok craftsmanship is hold at high regards, specially that of wine and foodstuffs, and their warriors are known to fight with savagery. Above all the Rhodok value freedom: to farm, make industry, profit, and to choose their rulers. For Rhodoks despise the idea of blood inheritance, and instead believe in merit, as their god Kronvalt taught them.
-### Society
+#### Society
 - **Emperor:** 
    - _Vronenent_
    - _Vronenentin_ (female)
@@ -116,7 +116,7 @@ Hailing from west-over-seas, the Rhodok count amongst the Wilunding tribes that 
 
 ### Massa
 The Massa were once one of the largest if lowliest of Wilunding tribes. They were among the first wave of invaders into the Calradian west. Naturally nomadic shepherds, they never took to “Vlandian” settlement under the Imperial yoke. Penalised for grazing their flocks on feudal land, the Massa bitterly refused to give up their old ways. When the Osrickin revolted against the Calradians, the Massa were at the forefront. Their devotion to religious devastation made them among the most feared of the rebel tribes. They slaughtered cities wholesale and ransacked vast tracts of agricultural land. Although their dialect and people did in fact merge with Rhodok and Swadian settlers in the newly formed Vlandia, many Massa simply wandered onwards. Thus they gathered in their last great migration, and rode the sea southwards, to a densely wooded peninsula they call Ansiwe Fragifts: Gift of the Gods. A land ripe with both fruit and disease, inhabited by beasts and the Widugauja - native tribes with no kingdom to speak of.
-### Society
+#### Society
 - **Emperor:** 
    - _Fraujinonds_
    - _Fraujinondei_ (female)
@@ -152,7 +152,7 @@ The Massa were once one of the largest if lowliest of Wilunding tribes. They wer
 
 ### Balionian
 Balion is the land from whence the Wilunding came: the kingdom of west-over-seas. Many Wilunding tribes left their home for the prospect of more bountiful land, leaving much of Balion uninhabited. Of these, the largest are: the Osrickin, the Swadisch, the Rhodok and the Massa. However, the Island-Kingdom still reaches Calradia through trade connections and occasional adventurers. Many a sellsword also find work within Calradia: the settled Wilunding lords oft turn to these for support in their infighting, for they know the Balionians are too few to take their land. Though the Balionians worship older gods, in Calradia they are quick to adopt the local Wilunding gods, as these share much in tradition with their homeland. One could think of the Balionian as the tradition that binds all the Wilunding, unbesmirched by Calradia.
-### Society
+#### Society
 - **Emperor:** 
    - _Brytenwealda_
    - _Brytenwealden_ (female)
@@ -194,6 +194,97 @@ Balion is the land from whence the Wilunding came: the kingdom of west-over-seas
 ![Imgur](https://imgur.com/VOEZi8M.jpg)  
 **Faithful:** All Vlandic.  
 **Preacher locations:** Villages, Towns.
+</details>
+
+## Northern Calradic
+<details>
+  <summary>Cultures</summary>
+
+### Sturgiskyy
+The Sturgiski come from the northern woods, just south of the icy Byalic Sea. For centuries they lived an isolated existence in the dark forests, their numbers kept in check by the deadly winters. But as the Empire expanded to fill out the Calradian continent, traders ventured into the woods in search of honey, bog iron, and most of all fur. Great towns sprung up on the network of bays and lakes that joined the Sturgian lands to the outside world, attracting fortune-seekers from the coast, the steppes, and the Nordlands. The princes and boyars of this land have now begun to turn their eyes outward, earning themselves for a reputation for their warlike approach to business and their businesslike approach to war. Much of the Sturgiski nobility traces their lineage to various Jumne adventurers that settled within the northern shores, such as the Gundaroving and the Vagiroving.
+
+#### Society
+- **Emperor** 
+   - _Koról_
+   - _Koroléva_ (female)
+   - _Korolévstvo_ (territory)
+- **King** 
+   - _Velykyy Knjaz_ 
+   - _Velykyy Knjahýnja_ (female)
+   - _Velykyy Knjazývstvo_ (territory)
+- **Prince** 
+  - _Knjaz_ 
+  - _Knjahýnja_ (female) 
+  - _Knjázi_ (plural)
+- **Duke** 
+  - _Knjaz_ 
+  - _Knjahýnja_ (female) 
+  - _Knjazývstvo_ (territory)
+- **Count**
+   - _Bojárin_
+   - _Bojarýnja_ (female)
+   - _Bojárstvo_ (territory)
+- **Baron** 
+   - _Vojevóda_
+   - _Vojevodýnja_ (female)
+   - _Vojevódastvo_ (territory)
+- **Lord** 
+   - _Gospodin_
+   - _Gospodja_ (female)
+   - _Gospoda_ (territory)
+- **Knight** 
+   - _Druzhinnik_
+   - _Druzhinnica_ (female)
+   - _Druzhina_ (plural)
+
+### Vakken
+The Vakken are tribes natural to the Ircaran Wildlands, close by the Kachyar peninsula. Long ago, the Vakken and the Sturgians were closer kin. Though they increasingly distanced themselves, both tribes remained binded by their geography and faiths, which still share ancient traits. Unlike the Sturgians, however, the Vakken have never organized themselves in a kingdom. Their tribes scattered along the northern forests, all the way to the Karakaz river. The strongest tribes have built themselves forest-forts, but most Vakken still live by their tribe, deep in the woods. The woodland is their home, and sacred to their faith. No one can match the Vakken in hunting or foresting.   
+#### Society
+- **Emperor** 
+   - _Maailmas_
+   - _Maailmatar_ (female)
+   - _Maailmanvalta_ (territory)
+- **King** 
+   - _Valtias_ 
+   - _Valtiatar_ (female)
+   - _Valtakunta_ (territory)
+- **Prince** 
+  - _Ruhtinas_ 
+  - _Ruhtinatar_ (female) 
+  - _Ruhtinaat_ (plural)
+- **Duke** 
+  - _Ruhtinas_ 
+  - _Ruhtinatar_ (female) 
+  - _Ruhtinaskunta_ (territory)
+- **Count**
+   - _Bojárin_
+   - _Bojarýnja_ (female)
+   - _Bojárstvo_ (territory)
+- **Baron** 
+   - _Kreivi_
+   - _Kreivatar_ (female)
+   - _Kreivikunta_ (territory)
+- **Lord** 
+   - _Vapaaherra_
+   - _Vapaaherratar_ (female)
+   - _Vapaaherrakunta_ (territory)
+- **Knight** 
+   - _Johtaja_
+   - _Johtajatar_ (female)
+   - _Haimo_ (plural)
+</details>
+
+<details>
+  <summary>Faiths</summary>
+  
+![Imgur](https://imgur.com/FBabYVU.jpg)  
+**Faithful:** Sturgian notables, Kuloving, Togaroving, Vezhoving, Ubroving, Kostoroving, Lake Rats.  
+**Preacher locations:** Villages.  
+
+### Religion
+![Imgur](https://imgur.com/mDuluDb.jpg)  
+**Faithful:** All Vakken, Forest People.  
+**Preacher locations:** Villages.
 </details>
 
 
@@ -286,87 +377,42 @@ The misty hills of north-western Calradia are dominated by the Battanian clans, 
 **Preacher locations:** Villages.
 
 
-## Wilunding
-The first Vlandians arrived from overseas, mercenaries and adventurers, speaking the tongues of many lands, taking the empire's silver to guard the frontiers against the unsubdued tribes of the interior. They took their name from one of their first warlords, Wilund the Bold - Valandion, in Calradic - and became known as the Vlandians. Their heavy cavalry, second to none, ran down the Emperor's foes from the Aserai wastes to the distant steppes. But cash-strapped officials soon began to pay them with land grants and titles instead of silver, perhaps not the most far-sighted of policies. The Vlandians settled, married, planted farms, and seized nearby imperial fortresses as their own. Now they are an independent kingdom, their traditions drawing from both Calradia and their distant homelands.
 
-
-### Realm
-***Kyningdóm Wilundinges***
-- Government: Tribal
-- Succession: Wilunding Elective
-- Inheritance: Seniority
-- Gender Law: Agnatic
-
-### Society
-- Emperor: Bretwalda
-- King: Kyning/Kyninge
-- Prince: Aetheling/Aethelinge
-- Duke: Ealdorman/Hlaefdige
-- Count: Horgrefe/Hlaefdige
-- Baron: Thegn/Hlaefdige
-- Lord: Hlaford/Hlaefdige
-- Knight: Cniht
-- Nobles: Gesithas
-- Artisans: Smithas
-- Tenants: Ceorlas
-- Serfs: Cottas
-- Slaves: Theowe
-
-
-### Religion
-![Imgur](https://imgur.com/VOEZi8M.jpg)  
-**Faithful:** All Vlandic.  
-**Preacher locations:** Villages, Towns.
-
-
-## Sturgian
-The Sturgians come from the northern woods, just south of the icy Byalic Sea. For centuries they lived an isolated existence in the dark forests, their numbers kept in check by the deadly winters. But as the Empire expanded to fill out the Calradian continent, traders ventured into the woods in search of honey, bog iron, and most of all fur. Great towns sprung up on the network of bays and lakes that joined the Sturgian lands to the outside world, attracting fortune-seekers from the coast, the steppes, and the Nordlands. The princes and boyars of this land have now begun to turn their eyes outward, earning themselves for a reputation for their warlike approach to business and their businesslike approach to war.
-
-
-### Realm
-***Sturgiske Knyazivstvo***
-- Government: Tribal
-- Succession: Tribal Elective
-- Inheritance: Seniority
-- Gender Law: Agnatic
-
-### Society
-- Emperor: Knyaz Polnoti/Knyaginya Polnoti
-- King: Velikiy Knyaz/Velikaya Knyaginya
-- Prince: Knyaz/Knyaginya
-- Duke: Knyaz/Knyaginya
-- Count: Boyar/Boyarina
-- Baron: Voivode/Voivodina
-- Lord: Gospodin/Gospoda
-- Knight: Druzhinnik/Druzhinnica
-- Nobles: Dvorjáne
-- Artisans: Remisnyky
-- Tenants: Smerdy
-- Serfs: Kholops
-- Slaves: Thralls
-
-
-### Religion
-![Imgur](https://imgur.com/FBabYVU.jpg)  
-**Faithful:** Sturgian notables, Kuloving, Togaroving, Vezhoving, Ubroving, Kostoroving, Lake Rats.  
-**Preacher locations:** Villages.  
-
-
-## Junme
-### Society
-- Emperor: Storkungen/Riksdrottning
-- King: Konung/Drottning
-- Prince: Fursteson/Furstedatter
-- Duke: Riksjarl/Rikshaerskarinna
-- Count: Jarl/Haerskarinna
-- Baron: Aedling/Drott
-- Lord: Hoevding
-- Knight: Vaepnare/Vaepnarinna
-- Nobles:
-- Artisans: Smithar
-- Tenants: Karlar
-- Serfs: Leysingjar
-- Slaves: Thraelar
+### Jumne
+The Jumne hail from a continent north of Calradia, their namesake. Masters of the longship, they have long since reached Calradia in independent incursions, be them for trading, settling or pillaging. Much like the Wilunding, with whom they share a distant ancestry, the presence of the Jumne has increasingly become a threat for those settled in Calradia. Most of their influence has been on the northern shores, largely in contact with the Sturgiskyy and Vakken tribes. Many Sturgiskyy dynasties can trace their origins to Jumne adventurers, such as the Gundaroving themselves, rulers of the Grand Principality of the Sturgiski. The saga of the Jumne has not yet finished, for there is still land to settle and kingdoms to pillage...   
+#### Society
+- **Emperor** 
+   - _Storkungen_
+   - _Riksdrottning_ (female)
+   - _Storkungendómr_ (territory)
+- **King** 
+   - _Konung_ 
+   - _Drottning_ (female)
+   - _Konungdómr_ (territory)
+- **Prince** 
+  - _Fursteson_ 
+  - _Furstedatter_ (female) 
+  - _Furstanar_ (plural)
+- **Duke** 
+  - _Jarl_ 
+  - _Haerskarinna_ (female) 
+  - _Jarldómr_ (territory)
+- **Count**
+   - _Thegn_
+   - _Thegna_ (female)
+   - _Thegndómr_ (territory)
+- **Baron** 
+   - _Aedling_
+   - _Drott_ (female)
+   - _Aedlingdómr_ (territory)
+- **Lord** 
+   - _Hoevding_
+   - _Hoevdinga_ (female)
+   - _Hoevdingdómr_ (territory)
+- **Knight** 
+   - _Vaepnare_
+   - _Vaepnarinna_ (female)
+   - _Vaepnarenar_ (plural)
 
 
 ### Religion
@@ -374,19 +420,6 @@ The Sturgians come from the northern woods, just south of the icy Byalic Sea. Fo
 **Faithful:** All Junme, Gundaroving, Vagiroving, Ormidoving, Isyaroving, Skolderbroda, a few Sturgian notables.  
 **Preacher locations:** Villages.  
 
-
-## Vakken
-The Vakken are masters of the forest, having inhabited the Ircaran woods and the regions around the Chertyg mountains for thousands of years. All this time they have lived in a quasi-isolationist state, if not for their occasional clashes or cooperation with the Sturgians, their closest kin outside the Vakken tribes. Similarly, they have both trade and warred with the Junme, who alawys arrive suddenly on their longships, rarely making it clear if their intent is trading or pillaging. Yet, the Junme and any other raiders have never conquered the deep woods, where they instead have a history of being butchered by Vakken natives. To this day, the Vakken live mostly in isolation, sometimes with groups and representatives in Sturgian towns and villages, who think of them as a fierce, close-knit group.
-
-
-
-### Society
-
-
-### Religion
-![Imgur](https://imgur.com/mDuluDb.jpg)  
-**Faithful:** All Vakken, Forest People.  
-**Preacher locations:** Villages.
 
 
 ## Devseg
