@@ -2,6 +2,202 @@
 
 # Cultures
 
+## Wilunding
+<details>
+  <summary>Cultures</summary>
+  
+### Osrickin
+Claiming themselves the descendants of Osric Iron-Arm, the Osrickin are one the largest Wilunding tribes that migrated from west-over-seas. Among the original tribes, the Osrickin hold the greatest sway, represented by Derthert dey Meroc, who styles himself 'King of all the Wilunding' - a comfortable lie. Theirs is also the tradition of horsemanship and gallantry, which they hold highest amongst the original tribes. The Osrickin, having consolidated power over the Calradoi, were at the vanguard of reorganizing their kingdom into a feudal, organized structure, rather than a confederation of squabbling tribes. Such ideas were taken from the conquered Calradoi institutions and nobility, many of whom intermarried with the newly-settling Wilunding families - an easier choice than being butchered. Such mixing created a culture and language distinctively divergent from their original Wilunding origins. For relegating the other tribes to inferior positions, as well as their increasingly Calradoi-like tendencies, other Wilunding tribes accuse the Osrickin of betraying tradition, and claim their lineage a farse.   
+### Society
+- **Emperor:** 
+   - _Emperere_
+   - _Emperesse_ (female)
+   - _Empires_ (territory)
+- **King** 
+   - _Reis_ 
+   - _Reigne_ (female)
+   - _Regnes_ (territory)
+- **Prince** 
+  - _Edelings_ 
+  - _Edelesse_ (female) 
+  - _Edeling_ (plural)
+- **Duke** 
+  - _Princes_ 
+  - _Princesse_ (female) 
+  - _Principaliz_ (territory)
+- **Count**
+   - _Cuens_
+   - _Contesse_ (female)
+   - _Cuntez_ (territory)
+- **Baron** 
+   - _Bers_
+   - _Beresse_ (female)
+   - _Baronie_ (territory)
+- **Lord** 
+   - _Sire_
+   - _Siresse_ (female)
+   - _Seignurie_ (territory)
+- **Knight** 
+   - _Chevalers_
+   - _Chevalesse_ (female)
+   - _Chevaler_ (plural)
+
+### Swadisch
+The second largest Wilunding tribe to settle in Western Calradia, the Swadisch have marked their presence ever since the first Wilunding incursions. Among the notable Wilunding warlords counts Oca, a patron of Swadisch belief and tradition. The Swadisch respect rulership, but value their autonomy: to be lord or lady of his or her castle is what every Swadisch desires, for they distinctively do not discriminate women as family heads. Horsemanship is at the core of their tradition, as in most Wilunding cultures, as well as industriousness: Swadisch craftsmen find no match among other tribes. Many among the Swadisch nobility feel repressed by their Osrickin overlords, causing many a revolt in hopes of increased Swadisch influence.    
+### Society
+- **Emperor:** 
+   - _Fronenant_
+   - _Fronenantin_ (female)
+   - _Fronenantriche_ (territory)
+- **King** 
+   - _Kunic_ 
+   - _Kunigin_ (female)
+   - _Kunicriche_ (territory)
+- **Prince** 
+  - _Edelinc_ 
+  - _Edelvrouwe_ (female) 
+  - _Edelincen_ (plural)
+- **Duke** 
+  - _Herzoge_ 
+  - _Herzogin_ (female) 
+  - _Herzogentuom_ (territory)
+- **Count**
+   - _Grave_
+   - _Gravin_ (female)
+   - _Graveschaft_ (territory)
+- **Baron** 
+   - _Burcgrave_
+   - _Burcgravin_ (female)
+   - _Burcgraveschaft_ (territory)
+- **Lord** 
+   - _Gougrave_
+   - _Gougravin_ (female)
+   - _Gougraveschaft_ (territory)
+- **Knight** 
+   - _Herre_
+   - _Vrouwe_ (female)
+   - _Herren_ (plural)
+
+### Rhodok
+Hailing from west-over-seas, the Rhodok count amongst the Wilunding tribes that settled in Western Calradia, though the least influential of them. Few Rhodok families were granted sizable holdings, and none of the original warlords count amongst the Rhodok. Of all other Wilunding tribes, the Swadisch are who they share most kinship. Swadisch and Rhodok often work in tandem, though that usually means the Swadisch lead, and the Rhodok follow. Unlike most Wilunding, the Rhodok hold no particular love for horsemanship, a custom others find queer. Nevertheless, though not numerous, the Rhodok craftsmanship is hold at high regards, specially that of wine and foodstuffs, and their warriors are known to fight with savagery. Above all the Rhodok value freedom: to farm, make industry, profit, and to choose their rulers. For Rhodoks despise the idea of blood inheritance, and instead believe in merit, as their god Kronvalt taught them.
+### Society
+- **Emperor:** 
+   - _Vronenent_
+   - _Vronenentin_ (female)
+   - _Vronenentriich_ (territory)
+- **King** 
+   - _Hougekunic_ 
+   - _Hougekunigin_ (female)
+   - _Hougekunicriich_ (territory)
+- **Prince** 
+  - _Edelinc_ 
+  - _Edelfrou_ (female) 
+  - _Edelincen_ (plural)
+- **Duke** 
+  - _Kunic_ 
+  - _Kunigin_ (female) 
+  - _Kunicriich_ (territory)
+- **Count**
+   - _Grave_
+   - _Gravin_ (female)
+   - _Graveschaft_ (territory)
+- **Baron** 
+   - _Vriherre_
+   - _Vrifrou_ (female)
+   - _Vriherreschaft_ (territory)
+- **Lord** 
+   - _Lhandsherre_
+   - _Lhandsfrou_ (female)
+   - _Lhandsherreschaft_ (territory)
+- **Knight** 
+   - _Herre_
+   - _Frou_ (female)
+   - _Herren_ (plural)
+
+### Massa
+The Massa were once one of the largest if lowliest of Wilunding tribes. They were among the first wave of invaders into the Calradian west. Naturally nomadic shepherds, they never took to “Vlandian” settlement under the Imperial yoke. Penalised for grazing their flocks on feudal land, the Massa bitterly refused to give up their old ways. When the Osrickin revolted against the Calradians, the Massa were at the forefront. Their devotion to religious devastation made them among the most feared of the rebel tribes. They slaughtered cities wholesale and ransacked vast tracts of agricultural land. Although their dialect and people did in fact merge with Rhodok and Swadian settlers in the newly formed Vlandia, many Massa simply wandered onwards. Thus they gathered in their last great migration, and rode the sea southwards, to a densely wooded peninsula they call Ansiwe Fragifts: Gift of the Gods. A land ripe with both fruit and disease, inhabited by beasts and the Widugauja - native tribes with no kingdom to speak of.
+### Society
+- **Emperor:** 
+   - _Fraujinonds_
+   - _Fraujinondei_ (female)
+   - _Fraujinondgardi_ (territory)
+- **King** 
+   - _Thiudans_ 
+   - _Thiudana_ (female)
+   - _Thiudangardi_ (territory)
+- **Prince** 
+  - _Nithjis_ 
+  - _Nithjo_ (female) 
+  - _Nithjos_ (plural)
+- **Duke** 
+  - _Ufarreiks_ 
+  - _Ufarqino_ (female) 
+  - _Ufarreiki_ (territory)
+- **Count**
+   - _Reiks_
+   - _Qino_ (female)
+   - _Reiki_ (territory)
+- **Baron** 
+   - _Harjatuga_
+   - _Harjatugo_ (female)
+   - _Harjatugianassus_ (territory)
+- **Lord** 
+   - _Frauja_
+   - _Frauja_ (female)
+   - _Fraujinassus_ (territory)
+- **Knight** 
+   - _Rìkis_
+   - _Rìkis_ (female)
+   - _Rìkiai_ (plural)
+
+### Balionian
+Balion is the land from whence the Wilunding came: the kingdom of west-over-seas. Many Wilunding tribes left their home for the prospect of more bountiful land, leaving much of Balion uninhabited. Of these, the largest are: the Osrickin, the Swadisch, the Rhodok and the Massa. However, the Island-Kingdom still reaches Calradia through trade connections and occasional adventurers. Many a sellsword also find work within Calradia: the settled Wilunding lords oft turn to these for support in their infighting, for they know the Balionians are too few to take their land. Though the Balionians worship older gods, in Calradia they are quick to adopt the local Wilunding gods, as these share much in tradition with their homeland. One could think of the Balionian as the tradition that binds all the Wilunding, unbesmirched by Calradia.
+### Society
+- **Emperor:** 
+   - _Brytenwealda_
+   - _Brytenwealden_ (female)
+   - _Brytenríce_ (territory)
+- **King** 
+   - _Cyning_ 
+   - _Cwén_ (female)
+   - _Ríce_ (territory)
+- **Prince** 
+  - _Aetheling_ 
+  - _Hlaefdíge_ (female) 
+  - _Aethelingas_ (plural)
+- **Duke** 
+  - _Eorl_ 
+  - _Eorlen_ (female) 
+  - _Eorldóm_ (territory)
+- **Count**
+   - _Ealdormann_
+   - _Hlaefdíge_ (female)
+   - _Schyre_ (territory)
+- **Baron** 
+   - _Thegen_
+   - _Hlaefdíge_ (female)
+   - _Hundred_ (territory)
+- **Lord** 
+   - _Hláford_
+   - _Hlaefdíge_ (female)
+   - _Hlafordsciepe_ (territory)
+- **Knight** 
+   - _Gesíth_
+   - _Gesíthen_ (female)
+   - _Gesíthas_ (plural)
+
+</details>
+
+<details>
+  <summary>Faith</summary>
+  
+![Imgur](https://imgur.com/VOEZi8M.jpg)  
+**Faithful:** All Vlandic.  
+**Preacher locations:** Villages, Towns.
+</details>
+
+
+
 ## Calradoi
 The Calradians are the people of the Empire, though by now they have given their name to the entire continent which they dominate. A thousand years ago, they were an undistinguished tribe living in the hill country between the southern sea and the Battanian woods. One tradition set them apart from their neighbors - the Calradoi had no kings. Their citizenry has always taken an intense interest in the art of self-government, the balance between protecting the liberty of individuals and the needs of the state. Perhaps this is why they had a slight edge in the endless wars between one town and another, keeping armies in the field just a little longer, bouncing back just a little more quickly from a defeat. Some of their neighbors federated with them; others were overrun. Eventually the Calradians formed an empire, which evolved into a monarchy in all but name. Their leaders are no longer distinguished civic elders but great landholders scattered across the continent; the striking force of their armies is no longer citizen-infantry but heavily armored cataphracts in the retinues of the wealthy. But they still take their civic traditions very seriously, believing that the Calradian ideal can unite a continent in peace, if only the ”barbarians” beyond their borders would agree to submit to it.
 
