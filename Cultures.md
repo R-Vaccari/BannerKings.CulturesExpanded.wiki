@@ -196,7 +196,7 @@ Balion is the land from whence the Wilunding came: the kingdom of west-over-seas
 **Preacher locations:** Villages, Towns.
 </details>
 
-## Northern Calradic
+## Ircaran-Kachyar
 <details>
   <summary>Cultures</summary>
 
@@ -288,12 +288,48 @@ The Vakken are tribes natural to the Ircaran Wildlands, close by the Kachyar pen
 </details>
 
 
+## Calradic
+<details>
+  <summary>Cultures</summary>
 
-## Calradoi
-The Calradians are the people of the Empire, though by now they have given their name to the entire continent which they dominate. A thousand years ago, they were an undistinguished tribe living in the hill country between the southern sea and the Battanian woods. One tradition set them apart from their neighbors - the Calradoi had no kings. Their citizenry has always taken an intense interest in the art of self-government, the balance between protecting the liberty of individuals and the needs of the state. Perhaps this is why they had a slight edge in the endless wars between one town and another, keeping armies in the field just a little longer, bouncing back just a little more quickly from a defeat. Some of their neighbors federated with them; others were overrun. Eventually the Calradians formed an empire, which evolved into a monarchy in all but name. Their leaders are no longer distinguished civic elders but great landholders scattered across the continent; the striking force of their armies is no longer citizen-infantry but heavily armored cataphracts in the retinues of the wealthy. But they still take their civic traditions very seriously, believing that the Calradian ideal can unite a continent in peace, if only the ”barbarians” beyond their borders would agree to submit to it.
+### Calradicós
+The Calradoi are the people of the Empire, though by now they have given their name to the entire continent which they dominate. A thousand years ago, they were an undistinguished tribe living in the hill country between the southern sea and the Battanian woods. One tradition set them apart from their neighbors - the Calradoi had no kings. Their citizenry has always taken an intense interest in the art of self-government, the balance between protecting the liberty of individuals and the needs of the state. Perhaps this is why they had a slight edge in the endless wars between one town and another, keeping armies in the field just a little longer, bouncing back just a little more quickly from a defeat. Some of their neighbors federated with them; others were overrun. Eventually the Calradoi formed an empire, which evolved into a monarchy in all but name. Their leaders are no longer distinguished civic elders but great landholders scattered across the continent; the striking force of their armies is no longer citizen-infantry but heavily armored cataphracts in the retinues of the wealthy. But they still take their civic traditions very seriously, believing that the Calradian ideal can unite a continent in peace, if only the ”barbarians” beyond their borders would agree to submit to it.
 
+#### Society
+- **Emperor** 
+   - _Basileús_
+   - _Basíleia_ (female)
+   - _Basileía_ (territory)
+- **King** 
+   - _Exarkhos_ 
+   - _Exarkhousa_ (female)
+   - _Exarkhontía_ (territory)
+- **Prince** 
+  - _Princeps_ 
+  - _Principissa_ (female) 
+  - _Principes_ (plural)
+- **Duke** 
+  - _Doux_ 
+  - _Doucissa_ (female) 
+  - _Théma_ (plural)
+- **Count**
+  - _Árkhon_ 
+  - _Árkhousa_ (female) 
+  - _Arkhontía_ (territory)
+- **Baron** 
+   - _Kephalé_
+   - _Kephalé_ (female)
+   - _Katepaníkion_ (territory)
+- **Lord** 
+   - _Coryárkhos_
+   - _Coryárkhousa_ (female)
+   - _Corys_ (territory)
+- **Knight** 
+   - _Pronoiarius_
+   - _Pronoiaria_ (female)
+   - _Pronoiarii_ (plural)
 
-### Realms
+#### Realms
 ***Politeia ton Calradoi***
 - Government: Republic
 - Succession: Republican Elective
@@ -312,23 +348,86 @@ The Calradians are the people of the Empire, though by now they have given their
 - Inheritance: Primogeniture
 - Gender Law: Cognatic
 
-### Society
-- Emperor: Basileús/Basíleia or Imperator/Imperatrix
-- King: Exarkhos/Exarkhousa or Rex/Regina
-- Prince: Princeps/Principissa
-- Duke: Doux/Doucissa or Dux/Ducissa
-- Count: Árkhon/Árkhousa or Conte/Cometessa
-- Baron: Kephalé or Baro/Baronessa
-- Lord: Dominus/Domina
-- Knight: Pronoiarius
-- Nobles: Nobiles
-- Artisans: Cives
-- Tenants: Coloni
-- Serfs: Servi
-- Slaves: Sclavi
 
+### Geroiako
+Geroia lies in the heart of the Perassic sea, between the realms of the Calradoi and the Nahasawi. Long since separated from the Calradoi, the Geroians have leveraged their position to exerce hegemony over the sea trade. Though other realms are progressively abandoning slavery, the Geroians still widely practice it, selling and buying human as cattle far and wide with their ships. As the Geroians are restricted to their small, stony islands, such slave trade has been largely responsible for their proeminence. Before their rising to lords of the Perassic sea, the Geroians were largely ignorant of and ignored by their neighbors, content with raising sheep and farming grape for the distinct Geroiako white wine. They have for centuries supplied the Calradoi with their human 'products', who eagerly sought abundance of slaves to fuel their imperial expansion. The Geroiako cities, formerly independent republics, are bound together by their Ducxate - a recent arrangement, in face of the growing threats of the Nahasawi, their trade nemesis. Nevertheless, the duke's seat is not hereditary, and the Geroians still choose amongst themselves who to lead them. To this day, the Geroiako ports are a melting pot of cultures, where one can find traders and adventurers from lands most wihtin Calradia have never heard of. Yet, most of them are sure to not cause fuss, for they know any breach of Geroiako law will mean unceremonious enslavement, regardless of origin or station.
 
-### Religions
+#### Society
+- **Emperor** 
+   - _Arciprincipe_
+   - _Arciprincipa_ (female)
+   - _Arciprincipateri_ (territory)
+- **King** 
+   - _Arciducxate_ 
+   - _Arciducxata_ (female)
+   - _Arciducxateri_ (territory)
+- **Prince** 
+  - _Principe_ 
+  - _Principa_ (female) 
+  - _Principi_ (plural)
+- **Duke** 
+  - _Ducxate_ 
+  - _Ducxata_ (female) 
+  - _Ducxateri_ (plural)
+- **Count**
+  - _Gondh_ 
+  - _Gonda_ (female) 
+  - _Gonderi_ (territory)
+- **Baron** 
+   - _Giudicadh_
+   - _Giudicada_ (female)
+   - _Giudicaderi_ (territory)
+- **Lord** 
+   - _Capitaine_
+   - _Capitaina_ (female)
+   - _Capitaneri_ (territory)
+- **Knight** 
+   - _Cavaliere_
+   - _Cavaliera_ (female)
+   - _Cavalieri_ (plural)
+
+### Biscanjano
+The Biscan Isles have long been colonized by the Calradoi, not long after the founding of Charasea. In the height of the Empire's wealth and decadence, Calradoi aristocrats would cruise around the isles on pleasure-boats, and build private villas by the picturesque, cliffy shores. Brigantia was the center of the Isles' commerce, shipping fine wines, olives and products from west-over-seas, as well as a hotspot for northern furs and hides to be distributed in all directions. Common folk at the isles lived in relative peace, if not for the Jumne raiders when the Empire could not afford to patrol its shores, and mostly raised local cattle on the lush, grassy hills. With the Advent of the Wilunding, Imperial administration was supplanted by a migration of Massa rulers. Contrary to their reputation, these rulers conquered the Isles peacefully, and have merged with the locals. Folks of this mixed culture now call themselves Biscanjanos, unifying their Calradoi legacy with the Massa language.
+
+#### Society
+- **Emperor** 
+   - _Grão-Rei_
+   - _Grã-Reinna_ (female)
+   - _Grão-Reinato_ (territory)
+- **King** 
+   - _Rei_ 
+   - _Reinna_ (female)
+   - _Reinato_ (territory)
+- **Prince** 
+  - _Princepe_ 
+  - _Princesa_ (female) 
+  - _Principes_ (plural)
+- **Duke** 
+  - _Duc_ 
+  - _Duca_ (female) 
+  - _Ducato_ (plural)
+- **Count**
+  - _Conde_ 
+  - _Condessa_ (female) 
+  - _Condato_ (territory)
+- **Baron** 
+   - _Barão_
+   - _Baronesa_ (female)
+   - _Baronato_ (territory)
+- **Lord** 
+   - _Sennor_
+   - _Sennora_ (female)
+   - _Sennorio_ (territory)
+- **Knight** 
+   - _Mesnadeiro_
+   - _Mesnadeira_ (female)
+   - _Mesnadeiros_ (plural)
+
+</details>
+
+<details>
+  <summary>Faiths</summary>
+  
 ![Imgur](https://imgur.com/b5hGlbk.jpg)  
 **Faithful:** Politeia ton Calradoi nobility, Calradoi notables across all Calradoi realms. Any remaining Calradoi clan or hero not covered by other Calradoi faiths.  
 **Preacher locations:** Villages, Castles, Towns.  
@@ -342,6 +441,10 @@ The Calradians are the people of the Empire, though by now they have given their
 ![Imgur](https://imgur.com/I0s4uRI.jpg)  
 **Faithful:** Diktatoría ton Calradoi nobility and some notables. Legion of the betrayed.  
 **Preacher locations:** Villages, Castles, Towns.  
+
+</details>
+
+
 
   
 ## Battanian
