@@ -497,39 +497,107 @@ The misty hills of north-western Calradia are dominated by the Battaniaid clans,
 </details>
 
 
+## Devseg
+<details>
+  <summary>Cultures</summary>
+
+### Devseglar
+Devseglar hail from the great grass steppes east of the Sulan Daglar. For generations their presence in the continent was that of raiding parties, content to returning to their homelands, where they lived as nomads. Two generations ago, Urkhun the Great united the Devseglar, and brought his horde upon the eastern Calradoi frontier. He was also known the Khuzait, the name other peoples call the Devseglar. In the former Calradoi lands, they conquered towns and settled in them, no longer roaming the steppes, and instead making their farms and homes within their new domain. Yet the tribes of the Khuzait confederacy still retain many of their nomadic traditions, and felt yurt tents stand next to mud-brick towers in settlements that are half-village, half-encampment. Many were butchered by the Devseglar, but many others instead spared: their khans have integrated locals within the khanate without bloodshed, regardless of their traditions, so long they pay tribute and serve the khanate.
+
+#### Society
+- **Emperor** 
+   - _Erxem Khagan_
+   - _Erxem Khatun_ (female)
+   - _Ulus_ (territory)
+- **King** 
+   - _Khagan_ 
+   - _Khatun_ (female)
+   - _Khaganlik_ (territory)
+- **Prince** 
+   - _Khan Khuu_
+   - _Gonji_ (female)
+   - _Khan Khuunud_ (plural)
+- **Duke** 
+  - _Khan_ 
+  - _Khanum_ (female) 
+  - _Khanlik_ (plural)
+- **Count**
+  - _Atabeg_ 
+  - _Atabegum_ (female) 
+  - _Atabeglik_ (territory)
+- **Baron** 
+  - _Beg_ 
+  - _Begum_ (female) 
+  - _Beglik_ (territory)
+- **Lord** 
+   - _Erxem_
+   - _Khatagtai_ (female)
+   - _Erxemlik_ (territory)
+- **Knight** 
+   - _Kheshig_
+   - _Kheshig_(female)
+   - _Kheshignud_ (plural)
+- Nobles: Soyliglar
+- Artisans: Ustalar
+- Tenants: Kiracilar
+- Serfs: Kolelar
+- Slaves: Kullar
+
+
+### Iltanlar
+The Iltanlar are distant kin of the eastern Devseg. They have long inhabited the Sulan Dag mountains, east of Ortongard, and mastered living its dry, unforgiving climate. Unlike their mounted kin, the Iltanlar predominantly live on the mountains, and thus do not use or fight on horses as extensively. Their mountain god, Iltan, is said to protect their people, so long they live by sacred places - the mountains, their streams and woods. They have mastered the way of ironmongery, quarrying stone and building walls on such slopes, where they have founded their fortified cities. Their greatest city was Baltakhand - founded on the western slopes of the Sulan Daglar, and thus with better access to fertile land and water, making the city thrive. Unlike their eastern kin, the Iltanlar warfare relies on infantry, a necessary adaptation to their sloped homelands. Nevertheless, horse and cattle are still raised on the Sulan Dag plateaus, holding still great favor within their culture and economy.
+
+#### Society
+- **Emperor** 
+   - _Erxem Khagan_
+   - _Erxem Khatun_ (female)
+   - _Ulus_ (territory)
+- **King** 
+   - _Khagan_ 
+   - _Khatun_ (female)
+   - _Khaganlik_ (territory)
+- **Prince** 
+   - _Khan Khuu_
+   - _Gonji_ (female)
+   - _Khan Khuunud_ (plural)
+- **Duke** 
+  - _Khan_ 
+  - _Khanum_ (female) 
+  - _Khanlik_ (plural)
+- **Count**
+  - _Atabeg_ 
+  - _Atabegum_ (female) 
+  - _Atabeglik_ (territory)
+- **Baron** 
+  - _Beg_ 
+  - _Begum_ (female) 
+  - _Beglik_ (territory)
+- **Lord** 
+   - _Erxem_
+   - _Khatagtai_ (female)
+   - _Erxemlik_ (territory)
+- **Knight** 
+   - _Kheshig_
+   - _Kheshig_(female)
+   - _Kheshignud_ (plural)
+- Nobles: Soyliglar
+- Artisans: Ustalar
+- Tenants: Kiracilar
+- Serfs: Kolelar
+- Slaves: Kullar
+
+</details>
+
+<details>
+  <summary>Faiths</summary>
+  
+![Imgur](https://imgur.com/sGx5Bwd.jpg)  
+**Faithful:** All Devseg.  
+**Preacher locations:** Villages. 
+
+</details>
 
   
-## Battanian
-The misty hills of north-western Calradia are dominated by the Battanian clans, the original inhabitants of much of the continent. Their hilltop fortresses have born witness to countless wars fought to resist outside invaders: first the Empire's legions, and more recently the rising Sturgian and Vlandian kingdoms. They are masters of the longbow, the night raid, the sudden wild charge out of the woods. They idolise valour, but especially like it when mixed with a bit of mischief - the cattle thief who can whisk an entire herd into the fog; the champion who dines with a rival tribe, and, regaling his hosts with an anecdote of battle, produces from his bag the skull of one of their kinsmen that he took as a souvenir.
-
-
-### Realm
-***Brenhiniaeth Battanwr***
-- Government: Tribal
-- Succession: Battanian Elective
-- Inheritance: Seniority
-- Gender Law: Agnatic
-
-### Society
-- Emperor: Pendreic
-- King: Ard-Righ/Ard-Banrigh
-- Prince: Prionnsa/Bana-Phrionnsa
-- Duke: Righ/Banrigh
-- Count: Mormaer/Bantiarna
-- Baron: Toisiche/Thaoiseach
-- Lord: Tighearna/Baintighearna
-- Knight: Fiann
-- Nobles: Uchelwr
-- Artisans: Crefftwr
-- Tenants: Gwerinwr
-- Serfs: Aillt
-- Slaves: Gweision
-
-
-### Religion
-![Imgur](https://imgur.com/YI3D44r.jpg)  
-**Faithful:** All Battanians.  
-**Preacher locations:** Villages.
 
 
 
@@ -570,44 +638,12 @@ The Jumne hail from a continent north of Calradia, their namesake. Masters of th
    - _Vaepnarenar_ (plural)
 
 
+
 ### Religion
 ![Imgur](https://imgur.com/fNQiwvB.jpg)  
 **Faithful:** All Junme, Gundaroving, Vagiroving, Ormidoving, Isyaroving, Skolderbroda, a few Sturgian notables.  
 **Preacher locations:** Villages.  
 
-
-
-## Devseg
-The tribes that live in the great sea of grass east of the Empire have many names: Nachaghan, Arkits, Khergits, Karakhergits. Outsiders, however, usually refer to them collectively as the Khuzaits, after the clan that in the last two generations forged them into a conquering army. When Urkhun the Great accepted the surrender of the trading cities on the edge of the steppe, he ordered his noyans to give up their wandering lifestyle. They were given fiefs and money to build fortresses, and encouraged to turn local farmers into their tenants. Yet the tribes of the Khuzait confederacy still retain many of their nomadic traditions, and felt yurt tents stand next to mud-brick towers in settlements that are half-village, half-encampment.
-
-
-### Realm
-***Yeke Khuzait Ulus***
-- Government: Tribal
-- Succession: Tribal Elective
-- Inheritance: Seniority
-- Gender Law: Cognatic
-
-### Society
-- Emperor: Khagan/Khatun
-- King: Khan/Khanum
-- Prince: Khan Khuu/Gonji
-- Duke: Beyzade/Begumzade
-- Count: Atabey/Atabegum
-- Baron: Bey/Begum
-- Lord: Erxem/Khatagtai
-- Knight: Kheshig
-- Nobles: Soyliglar
-- Artisans: Ustalar
-- Tenants: Kiracilar
-- Serfs: Kolelar
-- Slaves: Kullar
-
-
-### Religion
-![Imgur](https://imgur.com/sGx5Bwd.jpg)  
-**Faithful:** All Devseg.  
-**Preacher locations:** Villages.  
 
 
 ## Nahawasi
