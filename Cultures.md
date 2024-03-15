@@ -311,7 +311,7 @@ The Calradoi are the people of the Empire, though by now they have given their n
 - **Duke** 
   - _Doux_ 
   - _Doucissa_ (female) 
-  - _Théma_ (plural)
+  - _Théma_ (territory)
 - **Count**
   - _Árkhon_ 
   - _Árkhousa_ (female) 
@@ -368,7 +368,7 @@ Geroia lies in the heart of the Perassic sea, between the realms of the Calradoi
 - **Duke** 
   - _Ducxate_ 
   - _Ducxata_ (female) 
-  - _Ducxateri_ (plural)
+  - _Ducxateri_ (territory)
 - **Count**
   - _Gondh_ 
   - _Gonda_ (female) 
@@ -405,7 +405,7 @@ The Biscan Isles have long been colonized by the Calradoi, not long after the fo
 - **Duke** 
   - _Duc_ 
   - _Duca_ (female) 
-  - _Ducato_ (plural)
+  - _Ducato_ (territory)
 - **Count**
   - _Conde_ 
   - _Condessa_ (female) 
@@ -467,7 +467,7 @@ The misty hills of north-western Calradia are dominated by the Battaniaid clans,
 - **Duke** 
   - _Brenhin_ 
   - _Brenhines_ (female) 
-  - _Brenhinaeth_ (plural)
+  - _Brenhinaeth_ (territory)
 - **Count**
   - _Tywysauc_ 
   - _Tywysoces_ (female) 
@@ -520,7 +520,7 @@ Devseglar hail from the great grass steppes east of the Sulan Daglar. For genera
 - **Duke** 
   - _Khan_ 
   - _Khanum_ (female) 
-  - _Khanlik_ (plural)
+  - _Khanlik_ (territory)
 - **Count**
   - _Atabeg_ 
   - _Atabegum_ (female) 
@@ -563,7 +563,7 @@ The Iltanlar are distant kin of the eastern Devseg. They have long inhabited the
 - **Duke** 
   - _Khan_ 
   - _Khanum_ (female) 
-  - _Khanlik_ (plural)
+  - _Khanlik_ (territory)
 - **Count**
   - _Atabeg_ 
   - _Atabegum_ (female) 
@@ -598,7 +598,137 @@ The Iltanlar are distant kin of the eastern Devseg. They have long inhabited the
 </details>
 
   
+## Nahasan
+<details>
+  <summary>Cultures</summary>
 
+### Nahasawi
+Natural to the Nahasa desert, the Nahasawi are a mixture of nomadic desert roamers and settled oasis farmers. Theirs are the traditions of horsemanship and camelry, both vital for trading along the many Nahasa routes. Among other cultures, the Nahasawi are known as unequal traders - it is said they never take a trade which is not in their advantage. The Nahasawi also come from a long tradition of poetry, scholarship and medicine: much like coin, they seek to acquire knowledge from far and wide. Each clan is fiercely proud of their lineage and often jealous of the others, yet they are a force to be reckoned with when united through a strong leader. Though they have not founded any cities themselves, the Nahasawi now rule over many great cities, taken both from Kannic and Siri, peoples that still hold the Nahasawi in low regard. Rather than spread out clans, the Nahasawi are now organized in a Sultanate - a system where being rich is almost the same as being legitimate. Their recent conquests, formerly Kannic cities across the sealine, were taken from the Calradoi, who lost their influence in the sourthern shores of the Jade Sea, which the Nahasawi call the Bahr al-Yeshm. An irony of history, for the Nahasawi clansmen oft served the legions as scouts, guides and ally cavalry against the Kannic.
+
+#### Society
+- **Emperor** 
+   - _Khalifa_
+   - _Khalifa_ (female)
+   - _Khilaafa_ (territory)
+- **King** 
+   - _Sultan_ 
+   - _Sultana_ (female)
+   - _Saltana_ (territory)
+- **Prince** 
+   - _Amiir_
+   - _Amiira_ (female)
+   - _Umaraa_ (plural)
+- **Duke** 
+  - _Amiir_ 
+  - _Amiira_ (female) 
+  - _Imaara_ (territory)
+- **Count**
+  - _Shayk_ 
+  - _Shaykah_ (female) 
+  - _Mashyaka_ (territory)
+- **Baron** 
+  - _Wali_ 
+  - _Walia_ (female) 
+  - _Walya_ (territory)
+- **Lord** 
+   - _Mawlaa_
+   - _Beghum_ (female)
+   - _Daya_ (territory)
+- **Knight** 
+   - _Faaris_
+   - _Faaris_ (female)
+   - _Fursan_ (plural)
+- Nobles: Nubala
+- Artisans: Hirafiyyuna
+- Tenants: Fallahun
+- Serfs: Aqnan
+- Slaves: Mamalik
+
+### Siri
+An ancient civilization born by the Aman river, known to the Nahasawi as Damar. The Siri, blessed by the fertility of the Aman, have mastered farming grain, dates and papyrus by the riverbanks such that their realm has great food abundance, despite being in the very core of the Nahasa desert. Unlike most cultures, they have organized themselves in a matriarchal system: women are supposed to lead families, and often a Siri queen leads the realm. Women also participate in war, though only as expert archers, with the men responsible for the brutality of melee. Many say only the Battaneid are a match for the Siri in terms of bowmanship. Yet, the Siri are reluctant to march into war, so long their domain was not trespassed. For the most part, Siri society is more interested in trade, farming and the worship of their gods: human-animal hybrids, for which they have much devotion. The Siri have also developed a particular talent for masonry: in particular, their unique, pyramid-shaped stone buildings instantly set them apart even from the Kannic, who are also able masons. Such stone structures are said to house the gods and queens of yore, and very seldom the Siri allow strangers into their sacred places.
+
+#### Society
+- **Emperor** 
+   - _Uruigun Uru_
+   - _Ngonnenigun Ngonnen_ (female)
+   - _Urkane Ur_ (territory)
+- **King** 
+   - _Uru_ 
+   - _Ngonnen_ (female)
+   - _Urkane_ (territory)
+- **Prince** 
+   - _Pour_
+   - _Ngonnas_ (female)
+   - _Pournigou_ (plural)
+- **Duke** 
+  - _Mek_ 
+  - _Mek-Itt_ (female) 
+  - _Mekk_ (territory)
+- **Count**
+  - _Samet_ 
+  - _Samet-Itt_ (female) 
+  - _Samett_ (territory)
+- **Baron** 
+  - _Dawkatt_ 
+  - _Dawkatt-Itt_ (female) 
+  - _Dipp_ (territory)
+- **Lord** 
+   - _Ngod_
+   - _Ngod-Itt_ (female)
+   - _Erk_ (territory)
+- **Knight** 
+   - _Dignarel_
+   - _Dignarel-Itt_ (female)
+   - _Dignareligou_ (plural)
+
+### Kannic
+The Kannic are an ancient Calradian civilization based on the southern coasts of the Perass and Jade seas. They first built Razih, and later proceeded to colonize the entire southern coast. They were renowned for their masonry and shipbuilding: before the Calradoi or the Geroiako dominated the seas, it was the domain of the Kannic triremes, adorned with the vines of their goddess. The Vine Goddess, Ailatyn, guides the Kannic both in trade and war. To other cultures, they seem avaricious, but to the Kannic, making profit is a holy endeavour. The remainings of the Kannic now lie at Lys - their last large colony -, for much of their original lands have been taken by the Nahasawi, something for which the Kannic carry deep resentment. Their pristine stone cities, they say, shall one day be cleansed from the hut-dwelling nomads.
+
+#### Society
+- **Emperor** 
+   - _Rab Milk_
+   - _Rab Milkut_ (female)
+   - _Rab Mimlakit_ (territory)
+- **King** 
+   - _Milk_ 
+   - _Milkut_ (female)
+   - _Mimlakit_ (territory)
+- **Prince** 
+   - _Bin Milk_
+   - _Bit Milk_ (female)
+   - _Zar Milk_ (plural)
+- **Duke** 
+  - _Shar_ 
+  - _Sharut_ (female) 
+  - _Shararst_ (territory)
+- **Count**
+  - _Milqart_ 
+  - _Milqartit_ (female) 
+  - _Qart_ (territory)
+- **Baron** 
+  - _Adon_ 
+  - _Adonit_ (female) 
+  - _Godir_ (territory)
+- **Lord** 
+   - _Rab Bal_
+   - _Rab Balit_ (female)
+   - _Balarst_ (territory)
+- **Knight** 
+   - _Bal_
+   - _Balit_ (female)
+   - _Balt_ (plural)
+
+
+</details>
+
+<details>
+  <summary>Faiths</summary>
+  
+![Imgur](https://imgur.com/QeRqQnD.jpg)  
+**Faithful:** All Nahawasi.  
+**Preacher locations:** Villages, Castles, Towns.  
+
+</details>
 
 
 ### Jumne
@@ -637,46 +767,12 @@ The Jumne hail from a continent north of Calradia, their namesake. Masters of th
    - _Vaepnarinna_ (female)
    - _Vaepnarenar_ (plural)
 
-
-
 ### Religion
 ![Imgur](https://imgur.com/fNQiwvB.jpg)  
 **Faithful:** All Junme, Gundaroving, Vagiroving, Ormidoving, Isyaroving, Skolderbroda, a few Sturgian notables.  
 **Preacher locations:** Villages.  
 
 
-
-## Nahawasi
-The Aserai are the principal inhabitants of the Nahasa, the Bronze Desert, in the south of Calradia. To the outsider it would appear a desolate place, fields of dunes broken by gravel plains and volcanic outcrops. But there is water underground, trapped in depressions or beneath the wadis where the occasional flash flood rumbles by, and in these oases people have settled. They are divided into dozens of clans and sub-clans, each with its elaborate genealogy, but are collectively known as the Banu Asera, the sons of Asera. Their sense of nationhood, such as it is, comes from tracing their lineage to this legendary patriarch. Their wealth and power, which is considerable, comes from controlling the isolated water-sources that allow caravans from distant lands to cross the desert.
-
-
-### Realm
-***Saljuqiyan-i Aserai***
-- Government: Tribal
-- Succession: Nahawasi Elective
-- Inheritance: Primogeniture
-- Gender Law: Agnatic
-
-### Society
-- Emperor: Khalifa
-- King: Sultan/Sultana
-- Prince: Shahzade
-- Duke: Emir/Emira
-- Count: Sheikh/Shaykah
-- Baron: Wali/Walia
-- Lord: Mawlaa/Beghum
-- Knight: Faaris
-- Nobles: Nubala
-- Artisans: Hirafiyyuna
-- Tenants: Fallahun
-- Serfs: Aqnan
-- Slaves: Mamalik
-
-
-### Religion
-![Imgur](https://imgur.com/QeRqQnD.jpg)  
-**Faithful:** All Nahawasi.  
-**Preacher locations:** Villages, Castles, Towns.  
 
 
 ## (Planned) Palaic
@@ -699,41 +795,3 @@ The Aserai are the principal inhabitants of the Nahasa, the Bronze Desert, in th
 - Baron: Argbadh
 - Lord: Masmughan
 - Knight: Aswar
-
-## (Planned) Osrickin
-
-## (Planned) Swadia
-- Emperor: Koenig/Koenigin
-- King: Pfalsgrave/Pfalsgravine
-- Prince: Herzoge/Herzogin
-- Duke: Margrave/Margravine
-- Count: Landsgrave/Landsgravine
-- Baron: Burgward
-- Lord: Landsherr/Landsfrau
-- Knight: Herr
-
-## (Planned) Rhodok
-
-## (Planned) Balion
-### Society
-- King: Sea King
-- Prince: Aetheling/Aethelinge
-- Duke: Earl/High Lady
-- Count: Thegn
-- Baron: High Reeve
-- Lord: Lord/Lady
-- Knight: Cniht
-
-## (Planned) Geroia
-- Emperor: Arciduce/Arciduca
-- King: Conte Supplicante/Contesa Supplicante
-- Prince: Principe/Principessa
-- Duke: Ducate/Ducata
-- Count: Marquese/Marquesa
-- Baron: Giudicate/Giudicata
-- Lord: Capitaine/Capitana
-- Knight: Seigneur/Seigneura
-
-## (Planned) Kanic
-
-## (Planned) Siri
