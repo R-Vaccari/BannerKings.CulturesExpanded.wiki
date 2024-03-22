@@ -13,8 +13,7 @@ Bannerlord: 1.2.8
 - Open Source Weaponry: 1.7.0   
 - RBM patches for each, with same versions for each   
 - [Ancient Civilizations](https://www.nexusmods.com/mountandblade2bannerlord/mods/5859): 1.3  <-------- or whatever is latest. The author deletes versions.      
-- [Expanded Bannerlord Armory](https://www.nexusmods.com/mountandblade2bannerlord/mods/5317)   
-- (OPTIONAL) [Ramsay`s Stuff](https://www.nexusmods.com/mountandblade2bannerlord/mods/3494?tab=files): 3.1  
+- [Orbis Terrae Armarium](https://www.nexusmods.com/mountandblade2bannerlord/mods/6473): 1.2 
 - [Historical Banners and Icons](https://www.nexusmods.com/mountandblade2bannerlord/mods/5622): 1.2.8c     
 - [Banner Kings and all its dependencies.](https://github.com/R-Vaccari/bannerlord-banner-kings#installation) **<-- READ DEPENDENCY VERSIONS.**    
 
