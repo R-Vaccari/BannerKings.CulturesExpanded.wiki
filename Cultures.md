@@ -773,6 +773,43 @@ The Jumne hail from a continent north of Calradia, their namesake. Masters of th
 **Preacher locations:** Villages.  
 
 
+### Darshi
+The Darshi are an ancient civilization that sprung by the Teyagh river and its sibling, the Nahr al-Kals. For millenia they have mastered trading far and wide, as well as farming grains and dates by the riverbanks, making use of any fertile land they could control. Their cities, built with great stone walls, withstood the raids of barbarians long before the Calradoi would pride themselves over their masonry. Currently, many of the originally northern Darshi settlements are now ruled by the Khuzait horselords, and the Darshianshahr finds itself in a defensive position. 
+#### Society
+- **Emperor** 
+   - _Shahanshah_
+   - _Shahbanu_ (female)
+   - _Shahanshahr_(territory)
+- **King** 
+   - _Shah_ 
+   - _Shahbanu_ (female)
+   - _Shahr_ (territory)
+- **Prince** 
+  - _Shahpur_ 
+  - _Shahdokht_ (female) 
+  - _Shahzade_ (plural)
+- **Duke** 
+  - _Shahrab_ 
+  - _Shahrabanu_ (female) 
+  - _Shahrabr_ (territory)
+- **Count**
+   - _Marzban_
+   - _Marzbanu_ (female)
+   - _Marz_ (territory)
+- **Baron** 
+   - _Hargbed_
+   - _Hargbanu_ (female)
+   - _Harg_ (territory)
+- **Lord** 
+   - _Dihqan_
+   - _Xatun_ (female)
+   - _Dih_ (territory)
+- **Knight** 
+   - _Aswar_
+   - _Aswar_(female)
+   - _Aswaran_ (plural)
+
+
 
 
 ## (Planned) Palaic
