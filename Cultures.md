@@ -3,9 +3,11 @@
 # Cultures
 
 ## Wilunding
+<img src="https://static.wikia.nocookie.net/mountandblade/images/5/59/Vlandia_concept_art_2.jpg/revision/latest/scale-to-width-down/1000?cb=20180302162759" alt="drawing" width="500"/>      
+ 
 <details>
   <summary>Cultures</summary>
-  
+
 ### Osrickin
 Claiming themselves the descendants of Osric Iron-Arm, the Osrickin are one the largest Wilunding tribes that migrated from west-over-seas. Among the original tribes, the Osrickin hold the greatest sway, represented by Derthert dey Meroc, who styles himself 'King of all the Wilunding' - a comfortable lie. Theirs is also the tradition of horsemanship and gallantry, which they hold highest amongst the original tribes. The Osrickin, having consolidated power over the Calradoi, were at the vanguard of reorganizing their kingdom into a feudal, organized structure, rather than a confederation of squabbling tribes. Such ideas were taken from the conquered Calradoi institutions and nobility, many of whom intermarried with the newly-settling Wilunding families - an easier choice than being butchered. Such mixing created a culture and language distinctively divergent from their original Wilunding origins. For relegating the other tribes to inferior positions, as well as their increasingly Calradoi-like tendencies, other Wilunding tribes accuse the Osrickin of betraying tradition, and claim their lineage a farse.   
 #### Society
@@ -41,6 +43,8 @@ Claiming themselves the descendants of Osric Iron-Arm, the Osrickin are one the 
    - _Chevalers_
    - _Chevalesse_ (female)
    - _Chevaler_ (plural)
+
+<img src="https://imgur.com/QIt2q6D.png" alt="drawing" width="500"/>    
 
 ### Swadisch
 The second largest Wilunding tribe to settle in Western Calradia, the Swadisch have marked their presence ever since the first Wilunding incursions. Among the notable Wilunding warlords counts Oca, a patron of Swadisch belief and tradition. The Swadisch respect rulership, but value their autonomy: to be lord or lady of his or her castle is what every Swadisch desires, for they distinctively do not discriminate women as family heads. Horsemanship is at the core of their tradition, as in most Wilunding cultures, as well as industriousness: Swadisch craftsmen find no match among other tribes. Many among the Swadisch nobility feel repressed by their Osrickin overlords, causing many a revolt in hopes of increased Swadisch influence.    
@@ -78,6 +82,9 @@ The second largest Wilunding tribe to settle in Western Calradia, the Swadisch h
    - _Vrouwe_ (female)
    - _Herren_ (plural)
 
+
+<img src="https://imgur.com/G5w8ucw.png" alt="drawing" width="500"/>   
+
 ### Rhodok
 Hailing from west-over-seas, the Rhodok count amongst the Wilunding tribes that settled in Western Calradia, though the least influential of them. Few Rhodok families were granted sizable holdings, and none of the original warlords count amongst the Rhodok. Of all other Wilunding tribes, the Swadisch are who they share most kinship. Swadisch and Rhodok often work in tandem, though that usually means the Swadisch lead, and the Rhodok follow. Unlike most Wilunding, the Rhodok hold no particular love for horsemanship, a custom others find queer. Nevertheless, though not numerous, the Rhodok craftsmanship is hold at high regards, specially that of wine and foodstuffs, and their warriors are known to fight with savagery. Above all the Rhodok value freedom: to farm, make industry, profit, and to choose their rulers. For Rhodoks despise the idea of blood inheritance, and instead believe in merit, as their god Kronvalt taught them.
 #### Society
@@ -113,6 +120,8 @@ Hailing from west-over-seas, the Rhodok count amongst the Wilunding tribes that 
    - _Herre_
    - _Frou_ (female)
    - _Herren_ (plural)
+
+<img src="https://imgur.com/hfFt7Kz.png" alt="drawing" width="500"/>   
 
 ### Massa
 The Massa were once one of the largest if lowliest of Wilunding tribes. They were among the first wave of invaders into the Calradian west. Naturally nomadic shepherds, they never took to “Vlandian” settlement under the Imperial yoke. Penalised for grazing their flocks on feudal land, the Massa bitterly refused to give up their old ways. When the Osrickin revolted against the Calradians, the Massa were at the forefront. Their devotion to religious devastation made them among the most feared of the rebel tribes. They slaughtered cities wholesale and ransacked vast tracts of agricultural land. Although their dialect and people did in fact merge with Rhodok and Swadian settlers in the newly formed Vlandia, many Massa simply wandered onwards. Thus they gathered in their last great migration, and rode the sea southwards, to a densely wooded peninsula they call Ansiwe Fragifts: Gift of the Gods. A land ripe with both fruit and disease, inhabited by beasts and the Widugauja - native tribes with no kingdom to speak of.
@@ -150,8 +159,11 @@ The Massa were once one of the largest if lowliest of Wilunding tribes. They wer
    - _Rìkis_ (female)
    - _Rìkiai_ (plural)
 
-### Balionian
-Balion is the land from whence the Wilunding came: the kingdom of west-over-seas. Many Wilunding tribes left their home for the prospect of more bountiful land, leaving much of Balion uninhabited. Of these, the largest are: the Osrickin, the Swadisch, the Rhodok and the Massa. However, the Island-Kingdom still reaches Calradia through trade connections and occasional adventurers. Many a sellsword also find work within Calradia: the settled Wilunding lords oft turn to these for support in their infighting, for they know the Balionians are too few to take their land. Though the Balionians worship older gods, in Calradia they are quick to adopt the local Wilunding gods, as these share much in tradition with their homeland. One could think of the Balionian as the tradition that binds all the Wilunding, unbesmirched by Calradia.
+
+<img src="https://imgur.com/AUd7gwD.png" alt="drawing" width="500"/>   
+
+### Balionling
+Balion is the land from whence the Wilunding came: the kingdom of west-over-seas. Many Wilunding tribes left their home for the prospect of more bountiful land, leaving much of Balion uninhabited. Of these, the largest are: the Osrickin, the Swadisch, the Rhodok and the Massa. However, the Island-Kingdom still reaches Calradia through trade connections and occasional adventurers. Many a sellsword also find work within Calradia: the settled Wilunding lords oft turn to these for support in their infighting, for they know the Balionlings are too few to take their land. Though the Balionlings worship older gods, in Calradia they are quick to adopt the local Wilunding gods, as these share much in tradition with their homeland. One could think of the Balionling as the tradition that binds all the Wilunding, unbesmirched by Calradia.
 #### Society
 - **Emperor:** 
    - _Brytenwealda_
@@ -192,11 +204,13 @@ Balion is the land from whence the Wilunding came: the kingdom of west-over-seas
   <summary>Faith</summary>
   
 ![Imgur](https://imgur.com/VOEZi8M.jpg)  
-**Faithful:** All Vlandic.  
+**Faithful:** All Wilunding.  
 **Preacher locations:** Villages, Towns.
 </details>
 
 ## Ircaran-Kachyar
+<img src="https://static.wikia.nocookie.net/mountandblade/images/f/f3/Sturgia_concept_art.jpg/revision/latest/scale-to-width-down/1000?cb=20180203071340" alt="drawing" width="500"/>     
+
 <details>
   <summary>Cultures</summary>
 
@@ -289,6 +303,8 @@ The Vakken are tribes natural to the Ircaran Wildlands, close by the Kachyar pen
 
 
 ## Calradic
+<img src="https://static.wikia.nocookie.net/mountandblade/images/8/87/Empire_concept_art.jpg/revision/latest/scale-to-width-down/1000?cb=20180302163105" alt="drawing" width="500"/>    
+
 <details>
   <summary>Cultures</summary>
 
@@ -445,6 +461,8 @@ The Biscan Isles have long been colonized by the Calradoi, not long after the fo
 </details>
 
 ## Derwyddol
+<img src="https://static.wikia.nocookie.net/mountandblade/images/e/e2/Battania_concept_art.jpg/revision/latest/scale-to-width-down/1000?cb=20180302161927" alt="drawing" width="500"/>  
+
 <details>
   <summary>Cultures</summary>
 
@@ -498,6 +516,8 @@ The misty hills of north-western Calradia are dominated by the Battaniaid clans,
 
 
 ## Devseg
+<img src="https://static.wikia.nocookie.net/mountandblade/images/b/b2/Khuzait_concept_art.jpg/revision/latest/scale-to-width-down/1000?cb=20180302162140" alt="drawing" width="500"/>  
+
 <details>
   <summary>Cultures</summary>
 
@@ -599,6 +619,9 @@ The Iltanlar are distant kin of the eastern Devseg. They have long inhabited the
 
   
 ## Nahasan
+<img src="https://static.wikia.nocookie.net/mountandblade/images/2/27/Aserai_concept_art.jpg/revision/latest/scale-to-width-down/1000?cb=20180302162455" alt="drawing" width="500"/>  
+
+
 <details>
   <summary>Cultures</summary>
 
@@ -681,8 +704,8 @@ An ancient civilization born by the Aman river, known to the Nahasawi as Damar. 
    - _Dignarel-Itt_ (female)
    - _Dignareligou_ (plural)
 
-### Kannic
-The Kannic are an ancient Calradian civilization based on the southern coasts of the Perass and Jade seas. They first built Razih, and later proceeded to colonize the entire southern coast. They were renowned for their masonry and shipbuilding: before the Calradoi or the Geroiako dominated the seas, it was the domain of the Kannic triremes, adorned with the vines of their goddess. The Vine Goddess, Ailatyn, guides the Kannic both in trade and war. To other cultures, they seem avaricious, but to the Kannic, making profit is a holy endeavour. The remainings of the Kannic now lie at Lys - their last large colony -, for much of their original lands have been taken by the Nahasawi, something for which the Kannic carry deep resentment. Their pristine stone cities, they say, shall one day be cleansed from the hut-dwelling nomads.
+### Kannan
+The Kannan, vulgarly known as Kannic, are an ancient Calradian civilization based on the southern coasts of the Perass and Jade seas. They first built Razih, and later proceeded to colonize the entire southern coast. They were renowned for their masonry and shipbuilding: before the Calradoi or the Geroiako dominated the seas, it was the domain of the Kannantriremes, adorned with the vines of their goddess. The Vine Goddess, Ailatyn, guides the Kannan both in trade and war. To other cultures, they seem avaricious, but to the Kannan, making profit is a holy endeavour. The remainings of the Kannan now lie at Lys - their last large colony -, for much of their original lands have been taken by the Nahasawi, something for which the Kannan carry deep resentment. Their pristine stone cities, they say, shall one day be cleansed from the hut-dwelling nomads.
 
 #### Society
 - **Emperor** 
@@ -731,7 +754,13 @@ The Kannic are an ancient Calradian civilization based on the southern coasts of
 </details>
 
 
-### Jumne
+ 
+## Jumne
+<img src="https://imgur.com/a1TfBFP.png" alt="drawing" width="400"/> 
+
+<details>
+  <summary>Details</summary>   
+
 The Jumne hail from a continent north of Calradia, their namesake. Masters of the longship, they have long since reached Calradia in independent incursions, be them for trading, settling or pillaging. Much like the Wilunding, with whom they share a distant ancestry, the presence of the Jumne has increasingly become a threat for those settled in Calradia. Most of their influence has been on the northern shores, largely in contact with the Sturgiskyy and Vakken tribes. Many Sturgiskyy dynasties can trace their origins to Jumne adventurers, such as the Gundaroving themselves, rulers of the Grand Principality of the Sturgiski. The saga of the Jumne has not yet finished, for there is still land to settle and kingdoms to pillage...   
 #### Society
 - **Emperor** 
@@ -772,8 +801,15 @@ The Jumne hail from a continent north of Calradia, their namesake. Masters of th
 **Faithful:** All Junme, Gundaroving, Vagiroving, Ormidoving, Isyaroving, Skolderbroda, a few Sturgian notables.  
 **Preacher locations:** Villages.  
 
+</details>
 
-### Darshi
+
+## Darshi
+
+<img src="https://imgur.com/k6wlbSQ.png" alt="drawing" width="500"/>
+
+<details>
+  <summary>Details</summary>  
 The Darshi are an ancient civilization that sprung by the Teyagh river and its sibling, the Nahr al-Kals. For millenia they have mastered trading far and wide, as well as farming grains and dates by the riverbanks, making use of any fertile land they could control. Their cities, built with great stone walls, withstood the raids of barbarians long before the Calradoi would pride themselves over their masonry. Currently, many of the originally northern Darshi settlements are now ruled by the Khuzait horselords, and the Darshianshahr finds itself in a defensive position. 
 #### Society
 - **Emperor** 
@@ -809,10 +845,11 @@ The Darshi are an ancient civilization that sprung by the Teyagh river and its s
    - _Aswar_(female)
    - _Aswaran_ (plural)
 
+</details>
 
 
 
-## (Planned) Palaic
+## (Planned) Palaicoi
 - King: Rézas/Rézina (Rézasdón)
 - Prince: Rézaskenthas
 - Duke: Paradysnat (Gavasdón)
@@ -822,13 +859,3 @@ The Darshi are an ancient civilization that sprung by the Teyagh river and its s
 
 ## (Planned) Laconian  
 
-## (Planned) Darshi
-### Society
-- Emperor: Shahanshah
-- King: Shah
-- Prince: Shahzada/Shahdokht
-- Duke: Shahrab 
-- Count: Marzoban
-- Baron: Argbadh
-- Lord: Masmughan
-- Knight: Aswar
