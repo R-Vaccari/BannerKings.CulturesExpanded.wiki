@@ -5,12 +5,15 @@
 ## Wilunding
 <img src="https://static.wikia.nocookie.net/mountandblade/images/5/59/Vlandia_concept_art_2.jpg/revision/latest/scale-to-width-down/1000?cb=20180302162759" alt="drawing" width="500"/>    
 
-### Lore Basis / Real Life   
+<details>
+  <summary>Lore Basis / Real Life </summary>
+
 Wilunding is the endonym for the "Vlandians". From TW dev blog: `They took their name from one of their first warlords, Wilund the Bold - Valandion, in Calradic - and became known as the Vlandians`, meaning that "Vladian" is the English form of the Calradic form of Wilund. Wilund is a Germanic name, a variation of the god-smith Weyland of Germanic paganism. Add to that the Germanic suffix "ing", meaning "descendent of, belonging to" and you have their actual endonym: Wilunding, "those that descend from Wilund".   
 
 The Wilunding represent Germanic peoples. Not only that is self-evident by their namesake being that of a Germanic god, many other Germanic aspects are present, specially in early Vlandia lore, and specially geared towards Anglo-Saxon germanics. The second most notable Wilunding warlord we hear about is Osric - `god` (os) + `king` (ric). After that, we have Horsa - a mythical character in the migration of Angles and Saxons into Britannia. Some place names are also evident of this: Ostican's description says "some of the first Vlandians to come to Calradia's shores settled in the back alleys of this town", meaning that Wilund came here. Ostican means nothing more than: `god` (os) + `taken` (tican, altered from Old English "tacen" for fantasy purposes). Therefore, it is very evident that Wilunding religious belief also matches historical Germanic traditional belief systems, believing in human-shaped gods that walk the earth, heroic warring gods and the worship of their heroic ancestors.   
 
 We know they are represented by multiple peoples from the same devblog by TW: `They came from overseas, mercenaries and adventurers, speaking the tongues of many lands`. For this reason, Warband's `Swadians` and `Rhodoks` were naturally interpreted as being 2 of such tribes. And yes, Rhodoks are Germanic - the mod answers this question once and for all. In addition to them we have fabricated the `Osrickin`, who represent a mixture of traditional Wilunding roots with Calradic institutions and culture, meant to represent TW's "Norman" aspect of the Wilunding (as Normans aren't a group of Germanic people). We have the `Balionlings`, also inherited from Warband, who are clearly meant to represent a early-England type of culture. Therefore, they are represent here as Anglo-Saxons, the "unbismerched" traditional Wilundings from which the other tribes branched off in the past. Lastly, we have the `Massa`, a Bannerlord addition, who are meant to represent Gothic peoples.
+</details>   
  
 <details>
   <summary>Cultures</summary>
@@ -220,6 +223,20 @@ Balion is the land from whence the Wilunding came: the kingdom of west-over-seas
 
 ## Ircaran-Kachyar
 <img src="https://static.wikia.nocookie.net/mountandblade/images/f/f3/Sturgia_concept_art.jpg/revision/latest/scale-to-width-down/1000?cb=20180203071340" alt="drawing" width="500"/>     
+
+
+<details>
+  <summary>Lore Basis / Real Life</summary>
+
+Ircaran-Kachyar is our term to represent the cultures native to Calardia's north. 2 cultures define this group: `Sturgiskyy` and `Vakken`. The Sturgiski (plural of Sturgiskyy) are representing, as per TW, the Rus, or breadly speaking, early Slavic peoples of Eastern Europe. This is very evident by the use of Slavic nomenclature, title such as Prince and Grand-Prince to represent petty kings and high kings, the fur trade (a big part of Kiev Rus economy), their geography - everything, really. Even down the fact they have "Norse" elements - Many lore points connect the Sturgiski to the `Jumne`, who in fact represent Scandinavian peoples ingame. For instance, many clans of Sturgia have banners with Norse elements, if they are not explicitly (or in game file comments) said to descend from Jumne adventurers, such as the `Gundaroving` themselves, the rulers of Sturgia. Naturally, this is made to mirror the Rurikid dynasty, and the existence of a Scandinavian ruling class in early Slavic history.    
+
+**Therefore we can understand that the Sturgians are not meant to be Vikings, Norse or Scandinavians**. The Sturgiski are natural to Calradia, which we know Germanic peoples are not. The Sturgiski often in their history have the Jumne coming to their shores, as the Jumne continent is north of Calradia, and eventually some of them became rulers.  
+
+Finally, we have the `Vakken`, who represent none other than early Finnic peoples. This is already made evident in their name, the `Väki` are spirits of traditional Finnic belief. Spirits of the forest, much like the `People of the Forest`, as the Vakken are described by others. The `-en` suffix is also part of Finnish language, meaning "pertaining to", as is the double use of K letters. If this was not evident enough, we have other lore points that make it even more obvious, such as the village of `Alebat`, said to be inhabited by the `Vanni` woodspeople. Rookie interpreters of the lore would jump to say this means a new culture, the Vanni. Alebat is situated amid the Chertyg mountains, where we are told the Vakken inhabit. Vanni is nothing more than the Finnish version of `Sven`, a Scandinavian name. Alebat is situated in the northern shores, where the Jumne come. Sven is a Scandinavian name. Jumne are Scandinavian. Therefore, the Vanni are a Finnic tribe in contact with the Scandinavians, hence their name. Moreover, Alebat itself is based on the Estonian word `ale`, meaning to `slash-and-burn` (an attested practice of the Vakken) together with `-bat` meaning the past tense.   
+
+In real life terms, one would think of both these cultures as not related. Yet they do share a religious, Perun the thunder-god is Ukko, the sky-god. Moreover, they are geographically close, which matches their in-lore constant contact and disputes. For the purposes of the game, we can understand they are very distantly related, having branched away more than a thousand years ago, evolving into their own distinct characteristics, if not retaining some ancient shared features.
+
+</details>   
 
 <details>
   <summary>Cultures</summary>
