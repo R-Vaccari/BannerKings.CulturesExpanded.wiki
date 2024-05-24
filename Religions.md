@@ -24,7 +24,9 @@ Deemed to be the first Wilunding king in Calradia, Osric is responsible for the 
 #### Horsa
 <img src="https://imgur.com/66e789i.jpg" alt="drawing" width="400"/>   
  
-The warrior Horse-God, Horsa landed near the lordship of Horsger and planted his spear in the beach, which then became the namesake of the settlement. Horsa brought to the Wilunding the message of a new land for them to settlement. He has since become a prophet-like figure to the Wilunding peoples, foretelling the rise of their new kingdom. Though man and warrior, he is also depicted as a horse, a Wilunding symbol of both prosperity through the plough and war though the lance. In his honor, the Wilunding bury offerings of weapons, oft at the beach. According to the hestawicks, wisemen of the faith, such has Horsa said unto his followers: “Ye have buried your spears to me in this soil, and they shall grow again like crops whenever ye need them. And your harvest shall be war, and your bread shall be conquest.”
+The warrior Horse-God, Horsa landed near the lordship of Horsger and planted his spear in the beach, which then became the namesake of the settlement. Horsa brought to the Wilunding the message of a new land for them to settlement. He has since become a prophet-like figure to the Wilunding peoples, foretelling the rise of their new kingdom. Though man and warrior, he is also depicted as a horse, a Wilunding symbol of both prosperity through the plough and war though the lance. In his honor, the Wilunding bury offerings of weapons, oft at the beach. According to the hestawicks, wisemen of the faith, such has Horsa said unto his followers:   
+
+_Ye have buried your spears to me in this soil, and they shall grow again like crops whenever ye need them. And your harvest shall be war, and your bread shall be conquest._
 
 ***
 
