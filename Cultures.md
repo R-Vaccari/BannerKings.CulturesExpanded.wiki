@@ -507,12 +507,31 @@ The Biscan Isles have long been colonized by the Calradoi, not long after the fo
 
 ## Derwyddol
 <img src="https://static.wikia.nocookie.net/mountandblade/images/e/e2/Battania_concept_art.jpg/revision/latest/scale-to-width-down/1000?cb=20180302161927" alt="drawing" width="500"/>  
+<details>
+  <summary>Lore Basis / Real Life </summary>
+
+Before the Calradoi came to the continent, much of it was inhabited by the Derwyddol (druidic) peoples. Of these survive the `Battaniaid` (Battanians, singular `Battaneid`) into Bannerlord's timeline. Yet we know there once were also the `Palaicoi` (Palaics), of which the `Dryaticoi` could also be considered a subgroup. We know Palaics and Battanians share kinship due to both being the original inhabitants of Calradian heartlands, as well as sharing religious beliefs surrounding lakes and the world of spirits.
+
+The Battaniaid are inspired by the pre-Roman and pre-Anglo peoples of the Brittish isles: the Brythonic and Goedelic peoples. This is self-evident by the ample use of Welsh (Brythonic) and Irish (Goedelic) nomenclature. Preliminary concept art for the game lists the Battaniaid as 'Picts' (Brythonic). This is all also explicitly laid down by TW - `As readers have probably guessed, the Battanians are inspired by the Celtic peoples of Western Europe - in particular, the Picts, Irish, and Welsh of the early medieval era.`
+
+There is a common misconception that the Battanians are inspired by `Dacian` peoples.   
+
+**This is false.**   
+
+This misconception is a short-sighted interpretation resultant of the fact the Battanians use falxes, long swords created by Dacians of ancient times.   
+
+There are, in fact, a group inspired by Dacian peoples: the `Palaicoi`. It is likely TW wanted to introduce the Palaics into the game, given their numerous references within the heartland of the continent. And that the falx was designed so it could be used by the Palaics. Ultimately, the Palaics were not put into the game, and the developers likely wanted to use the falx anyway, and so assigned it to the Battanians, despite the fact they have their own highland long swords.   
+
+Alternatively, if we are to assume this was in fact intentional, it could still be explained lore-wise through the connection between the Battanians and Palaics - the Battanians would have assumed this practice from the Palaics, much like other shared practices both groups have. Either way - the Battanians are, without a doubt, representative of Brittish isles celtic groups. Nothing more.   
+
+
+</details>  
 
 <details>
   <summary>Cultures</summary>
 
 ### Battaneid
-The misty hills of north-western Calradia are dominated by the Battaniaid clans, the original inhabitants of much of the continent. Here they still practice their old beliefs: heroes of yore, river nymphs and sacred lakes that are portals to the divine world, such are the beliefs passed on by the Battaneid druids for generations. Their hilltop fortresses have born witness to countless wars fought to resist outside invaders: first the Empire's legions, and more recently the rising Sturgiski and Wilunding kingdoms. The Battaniaid clans often fought each other, each declaring themselves kings of their glen and hill. Yet, with the advent of such neighboring kingdoms, the clans have organized themselves into a high-kingdom: rather than various independent kings, now each king swears fealty to a high-king. Though this system can not satisfy every of their kings, the elected high-kings have preserved what little land the Battanaidd hold still. In addition, the Battanaidd are masters of the longbow, the night raid, the sudden wild charge out of the woods. They idolise valour, but especially like it when mixed with a bit of mischief - the cattle thief who can whisk an entire herd into the fog; the champion who dines with a rival tribe, and, regaling his hosts with an anecdote of battle, produces from his bag the skull of one of their kinsmen that he took as a souvenir.
+The misty hills of north-western Calradia are dominated by the Battaniaid clans, the original inhabitants of much of the continent. Here they still practice their old beliefs: heroes of yore, river nymphs and sacred lakes that are portals to the divine world, such are the beliefs passed on by the Battaneid druids for generations. Their hilltop fortresses have born witness to countless wars fought to resist outside invaders: first the Empire's legions, and more recently the rising Sturgiski and Wilunding kingdoms. The Battaniaid clans often fought each other, each declaring themselves kings of their glen and hill. Yet, with the advent of such neighboring kingdoms, the clans have organized themselves into a high-kingdom: rather than various independent kings, now each king swears fealty to a high-king. Though this system can not satisfy every of their kings, the elected high-kings have preserved what little land the Battaniaid hold still. In addition, the Battaniaid are masters of the longbow, the night raid, the sudden wild charge out of the woods. They idolise valour, but especially like it when mixed with a bit of mischief - the cattle thief who can whisk an entire herd into the fog; the champion who dines with a rival tribe, and, regaling his hosts with an anecdote of battle, produces from his bag the skull of one of their kinsmen that he took as a souvenir.
 
 #### Society
 - **Emperor** 
