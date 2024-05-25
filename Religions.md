@@ -80,7 +80,4 @@ Among the Sturgiski pray to Méhns, the lunar maiden. Although not a warrior as 
 
 Mar, the Sturgiskyy god of death, represents the inevitable within the cycle of life. In a way, he is also the god of life: Mar ascends from the Underworld upon winter, and this cycle of death is a necessary part for the renewal of life. As such, Winter is Mar's domain. The Sturgiski pray to him throughout the winter, in hopes of being spared for the next, hopefully bountiful, spring.
 
-***
-
-
 </details>
