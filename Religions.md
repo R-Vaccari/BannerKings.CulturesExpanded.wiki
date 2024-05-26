@@ -34,7 +34,21 @@ _Ye have buried your spears to me in this soil, and they shall grow again like c
 ### Oca
 <img src="https://imgur.com/fL9OKZ4.jpg" alt="drawing" width="400"/>    
 
-Oca, a god favored by the Swadisch, is often depicted as an Ox. He is believed to have the power to provide his faithful with bountiful crop yields, who were traditionally ploughed with oxen teams. Yet, it does not mean he is harmless, or to be trifled with - Oca may slaughter his enemies, including those that do not keep their oaths to him. His cult is strongest in eastern Vlandia, around Ocs Hall, named in his honor, but also a land of many legends.
+Oca, a god favored by the Swadisch, is often depicted as an Ox. He is believed to have the power to provide his faithful with bountiful crop yields, who were traditionally ploughed with oxen teams. Yet, it does not mean he is harmless, or to be trifled with - Oca may slaughter his enemies, including those that do not keep their oaths to him. His cult is strongest in eastern Vlandia, around Ocs Hall, named in his honor, but also a land of many legends.    
+
+***
+
+### Duza
+<img src="https://imgur.com/dmF41Qr.jpg" alt="drawing" width="400"/>    
+
+Duza are the divine twins, patrons of Massa tradition. It was through their guidance that the Massa gathered one last time on longships, only this time it was southwards, towards a land unlike any they had ever seen. Ansiwe Fragifts - Gift of the Gods, that is how they named their peninsula, ripe fruit and disease alike. It was there where the Massa found their home, and in gratitude they build sacred mounds to the Duza. It is believed the Duza still protect them, granting them immunity to these diseases in their new land, and guiding the winds of Massa ships lest they not be lost to the sea.    
+
+***
+
+### Valan
+<img src="https://imgur.com/whEIGNE.jpg" alt="drawing" width="400"/>    
+
+Valan the Strong was one among many Wilunding warlords to land on Calradia, specifically around Valanby, which takes its name after him. Near the major Trand river and plenty suitable farmland, this area was ripe for the settlement of his tribe. Yet the Calradoi resisted Valan's demands, compelling him to deliver his vengeance. Hestawicks tell the story of how Valan slaughtered an entire Calradoi host, unlike any man could, for they can not take the shape of a great wolf. Upon the defeat of his enemies, Valan made his hall on a promontory by the sea, Valsden. The Osrickin household dey Valant claim to be blood of wolf.
 
 </details>
 
