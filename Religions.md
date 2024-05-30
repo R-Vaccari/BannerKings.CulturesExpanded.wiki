@@ -95,3 +95,35 @@ Among the Sturgiski pray to Méhns, the lunar maiden. Although not a warrior as 
 Mar, the Sturgiskyy god of death, represents the inevitable within the cycle of life. In a way, he is also the god of life: Mar ascends from the Underworld upon winter, and this cycle of death is a necessary part for the renewal of life. As such, Winter is Mar's domain. The Sturgiski pray to him throughout the winter, in hopes of being spared for the next, hopefully bountiful, spring.
 
 </details>
+
+## Qanun Aseran
+
+Organized by the immediate sons of the legendary patriarch of the Nahasa, Qanun Aseran, the Law of Asera, forms the basis of philosophy, art and law among the members of the confederated Nahasawi tribes - otherwise now called Aserai. Aserai, or "those pertaining to Asera", represents the bringing together of the Nahasawi tribes, for which Asera is responsible, and thus considered to be himself one of the gods.
+
+Before the Patriarch, the Nahasawi wandered the Nahasa in Badw clans, or settled the escarpments of the Jarjara wherever moisture accumulated to provide them sustenance. These clans worshiped many gods, including at times the Jinn - spirits of the Nahasa. It was Asera who mediated the conflicts of the tribes, uniting them towards a common goal such that kin shall no longer slay kin, and the Nahasawi shall not bend their knees to foreign masters any longer (such as the Calradoi and the Darshi). Such was foretold to happen by Hatif, the god-prophet of the Badw, who, under a falling star, foretold the rise of Asera and the first Sultanate of the Nahasawi.
+
+<details>
+  <summary>Divinities</summary>
+
+### Asera
+<img src="https://imgur.com/EFknn32.jpg" alt="drawing" width="400"/>  
+
+First of his line, the legendary patriarch united the various badw tribes of the Nahasa and the coastal Behr al-Yeshm into the lawful confederacy of the Aserai Sultanate. Asera was deified by his deeds and the codes of law which allowed him to establish dominion and settle his people from the Jabal Tamar to the Jabal Ashab. Asera is that which all followers of his Code seek to live up to; though most followers will accept that the words of Asera are transcribed to benefit the bloodlines which followed him. Thus one can only ever seek to live as Asera did, and to know only their success upon arrival in Paradise.
+
+***
+
+### Hatif
+<img src="https://imgur.com/uiHlWZx.jpg" alt="drawing" width="400"/>  
+
+
+It is said by the Badw clans that every falling star represents either the birth or death of a great person. It was under a falling blue start that Hatif, the god-prophet, foretold the rise of Asera. Before this, Hatif was already part of Nahasawi belief systems, and was associated often with a mysterious voice that would prophecize that which was to come. However, no other prophecy was comparable to the rise of Asera and the unification of the tribes.
+
+***
+
+### Jinn
+<img src="https://imgur.com/zXJ72ZL.jpg" alt="drawing" width="400"/>  
+
+
+Spirits of elusive nature, the jinn are part of the Kannan and Nahasawi beliefs. They are said to hide away from humans, for the most part. Often, they take the shape of an animal, such as a cobra. Jinns can be both malign or benign. Their believers seek the wisdom of benign jinns, and ward away the malign with magic. Benign jinns are said to be wise in the ways of medicine and healing. The roamers of the Nahasa are particularly keen to praying to the jinn, more so than their settled Nahasawi counterpart, or the Kannan. It was on the rockfaces of the Jarjara that these nomads carved god-stones, including the depictions of the Jinn as serpents.
+
+</details>
