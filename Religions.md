@@ -113,10 +113,26 @@ First of his line, the legendary patriarch united the various badw tribes of the
 ***
 
 ### Hatif
-<img src="https://imgur.com/uiHlWZx.jpg" alt="drawing" width="400"/>  
+<img src="https://imgur.com/yeRc2o3.jpg" alt="drawing" width="400"/>  
 
 
-It is said by the Badw clans that every falling star represents either the birth or death of a great person. It was under a falling blue start that Hatif, the god-prophet, foretold the rise of Asera. Before this, Hatif was already part of Nahasawi belief systems, and was associated often with a mysterious voice that would prophecize that which was to come. However, no other prophecy was comparable to the rise of Asera and the unification of the tribes.
+It is said by the Badw clans that every falling star represents either the birth or death of a great person. It was under a falling star that Hatif, the god-prophet, foretold the rise of Asera. Before this, Hatif was already part of Nahasawi belief systems, and was associated often with a mysterious voice that would prophecize that which was to come. However, no other prophecy was comparable to the rise of Asera and the unification of the tribes.
+
+***
+
+### Jarjara
+<img src="https://imgur.com/ORphXYp.jpg" alt="drawing" width="400"/>  
+
+
+The life-giving god of the Nahasawi, responsible for erecting out of the sand the escarpments upon which they draw their sustenance. Jarjara is the builder, the giver of life. For it is through the escarpements that he created on the Nahasa that allow the Nahasawi to live. Nomadic or otherwise, every Nahasawi depends on the rocks of Jarjara, where moisture collects into wadis that provide life. It was on these rock edges that the Nahasawi first herded their desert sheep and goats, until eventually they would carve their own cities on the rockfaces. Jarjara is thus their god of life, the master sculptor of the Nahasa.
+
+***
+
+### Askar
+<img src="https://imgur.com/qmfQMDu.jpg" alt="drawing" width="400"/>  
+
+
+Once revered by the Badw clans, Askar guided the Nahasawi to where they would build their new home, the Damar. There they waged war upon the Siri and the Kannan, who struggled amongst themselves and any other that would claim the riverbanks of the sacred river. Under the guidance of Askar, the Nahasawi conquered their foes and for the first time, claimed their part of the Nahasa that was abundant in food and clean water, rather than being relegated to the Jarjaran wadis and oases. There they settled into a bountiful city, which they honored with the name of their god. Among the Jarjaran clans, Askar is prayed to for valor and prowess in war, specially so for a righteous cause.
 
 ***
 
