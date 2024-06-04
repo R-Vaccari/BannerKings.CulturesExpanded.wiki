@@ -38,10 +38,10 @@ Oca, a god favored by the Swadisch, is often depicted as an Ox. He is believed t
 
 ***
 
-### Duza
+### Ansduza
 <img src="https://imgur.com/dmF41Qr.jpg" alt="drawing" width="400"/>    
 
-Duza are the divine twins, patrons of Massa tradition. It was through their guidance that the Massa gathered one last time on longships, only this time it was southwards, towards a land unlike any they had ever seen. Ansiwe Fragifts - Gift of the Gods, that is how they named their peninsula, ripe fruit and disease alike. It was there where the Massa found their home, and in gratitude they build sacred mounds to the Duza. It is believed the Duza still protect them, granting them immunity to these diseases in their new land, and guiding the winds of Massa ships lest they not be lost to the sea.    
+Ansduza are the divine twins, patrons of Massa tradition. It was through their guidance that the Massa gathered one last time on longships, only this time it was southwards, towards a land unlike any they had ever seen. Ansiwe Fragifts - Gift of the Gods, that is how they named their peninsula, ripe fruit and disease alike. It was there where the Massa found their home, and in gratitude they build sacred mounds to the Ansduza. It is believed the Ansduza still protect them, granting them immunity to these diseases in their new land, and guiding the winds of Massa ships lest they not be lost to the sea.    
 
 ***
 
