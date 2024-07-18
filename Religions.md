@@ -97,6 +97,7 @@ Mar, the Sturgiskyy god of death, represents the inevitable within the cycle of 
 </details>
 
 ## Qanun Aseran
+![Imgur](https://imgur.com/lfeDUn3.jpg) 
 
 Organized by the immediate sons of the legendary patriarch of the Nahasa, Qanun Aseran, the Law of Asera, forms the basis of philosophy, art and law among the members of the confederated Nahasawi tribes - otherwise now called Aserai. Aserai, or "those pertaining to Asera", represents the bringing together of the Nahasawi tribes, for which Asera is responsible, and thus considered to be himself one of the gods.
 
@@ -141,5 +142,131 @@ Once revered by the Badw clans, Askar guided the Nahasawi to where they would bu
 
 
 Spirits of elusive nature, the jinn are part of the Kannan and Nahasawi beliefs. They are said to hide away from humans, for the most part. Often, they take the shape of an animal, such as a cobra. Jinns can be both malign or benign. Their believers seek the wisdom of benign jinns, and ward away the malign with magic. Benign jinns are said to be wise in the ways of medicine and healing. The roamers of the Nahasa are particularly keen to praying to the jinn, more so than their settled Nahasawi counterpart, or the Kannan. It was on the rockfaces of the Jarjara that these nomads carved god-stones, including the depictions of the Jinn as serpents.
+
+</details>
+
+## Atashyasna
+![Imgur](https://imgur.com/febGGEr.jpg) 
+
+The Immortal Flame, Atash Amesha, is the supreme Yazata of creation - one of many Yazatas, which can be understood as divine forces. Such beliefs have been passed on by the Darshi Mowbeds and Hirbads, dedicated clergymen that serve for life, for at least a millenia. Such teachings are written down in holy scripts kept within the Fire Temples - every Darshi city contains one of such temples, where a sacred flame is kept constantly burning in honour of the Atash Amesha. Such flames are crucial to the Darshi theological rites. Other Yazatas are also part of their faith, such as Aspas Suras, the Holy Waters, associated with bountiful prosperity. 
+
+Atashyasna proposes a dualistic view of the world. The great Yazatas represent holy virtues meant to be replicated by man, such as Wisdom and Justice. Other gods can be recognized within the Atashyasna, but often as demons - corrupt influences that take man away from the true virtues found within the Atashyasna teachings. In the end of the world, the Darshi believe, all land will be inundated with molten, sacred metal, and only those already purified by the Flame will survive it, while the rest will burn away.
+
+<details>
+  <summary>Divinities</summary>
+
+### Atash Amehsa
+The divine force of creation, the Immortal Flame is the fire of creation of the world. Like the flames of a forge, the world was forged by this force, according to the Darshi. A long Darshi literary tradition of poets and treatises describe many allegories around the Flame, the world and the founding of the Darshianshahr - the great Darshi kingdom. These texts are the basis of the Darshi theology, which revolves around the Atash. According to them, not unlike how the world was created, one day the Flame will cleanse the world, and a flood of molten metal will cleanse the earth.
+
+***
+
+### Apas Suras
+Apas Suras, the Pure Waters, is the chief goddess of the Teyagh and the Upeyratu. Both rivers are considered the holiest sources of life - for over a millenia their existence has been the foundation of Darshi society. Apas Suras is the divine force that brings such life that feeds the fields of grains and cattle herds, for every river is said to be an expression of Apas Suras. Often thought of in the form of a life-giving woman, common folk pray to Apas Suras for a bountiful harvest, the health of their family and livestock both, as well successful births for pregnant women.
+
+***
+
+### Veahram
+An Yazata that takes multiple forms, including that of a planet, Veahram is most often associated with glorious victory. Prayed to by men of war, his blessing brings might and masculine force to oneself, granting them victory over their foes. Veahram is the lord of the Aswaran - the heavy Darshi cavalry that spread the influence of the Flame through sword and lance. The Yazata is most invoked in war cries such that his favour grants safety and might to the faithful.
+
+</details>
+
+## Kitaab Alahan
+![Imgur](https://imgur.com/lfeDUn3.jpg) 
+
+Kitaab Alahan, the Book of Flame, is the Nahasawi interpretation of the teachings of the Atashyasna. Through the Sarrani courts the Atashyasna was brought to the nahasan-folk by guest Mowbeds and Hirbads, who taught the young Sarrani lords about the faith of the Immortal Flame. Thus, followers of the Book believe in the Atash Amesha, the Immortal Flame, and that Asera was a wielder of the Flame's will. It is said Hatif foretold the rise of Asera under a falling star, and what is a star, if not Flame incarnate? Therefore, the Book of Flame are writtings of the Amesha Atash and the Darshi yazatas, combined with the core of Nahasawi belief centered on the prophecy of Asera. Adherents of the Qanun Aseran denounce the Kitaab Alahan as a falsehood and corruption of their faith, while followers of the Atashyasna see Asera as nothing more than another Yazata, if one at all, adored by other people. Much like the Sarrani culture itself, Kitaab Alahan is a recent product of the contact between the Darshi and the once-nomadic Nahasawi Bani that settled west of the Nahr al-Kals, and thus it finds itself in a position of contested legitimacy.
+
+<details>
+  <summary>Divinities</summary>
+
+
+
+</details>
+
+
+## Calradiolismos
+![Imgur](https://imgur.com/v3kbpb8.jpg) 
+
+The founding cult of the Calradoi, Calradiolismos was contemporaneous to Calradios himself. Heavens, known to the Calradoi as Zeon, represent the supreme force of the world, that which bestows rightful and divine favor upon the virtuous. Such men are known as Divos - divine-like men with the grace of Ouranía. Many a time great emperors or generals have such Divos cults either created around them, or incited such cults themselves. In truth, the concept has been bastardized in favor of their ambitions. The Calradoi Senate would restrict such Divos anointments while it had the leverage to do so, such that ambitious generals could not overtake the Basileía with public support. With the advent of the Internecine, however, such restrictions have been completely forsaken.   
+
+<details>
+  <summary>Divinities</summary>
+
+### Calradios
+A millenia ago, it is said, Calradios arrived on the land that received his name, Calradia. He and his exiles sailed north from another continent, until they arrived on a peninsula where the first colony was stablished, Charasea. Over the following centuries, the Calradoi expanded over the continent, subjugating the native peoples, mainly Palaicoi and Battaniaid tribes. Imperial dynasties and claimants have ever since claimed descendancy to Calradios - the one blessed by Zeon, the Heavens. True or not, Calradios has long since been annointed by the people as their founder, and by the state as Divos and Augoustos, meaning 'the Great one'.
+
+***
+
+### Zeon, the Heavens
+The Supreme divine force of the Calradoi, Heavens was brought through Calradios to the continent over a millennia ago. It is through Heavens' favour, the Calradoi believe, that they built their Empire, which would only be possible through divine right. Indeed, it is said that individuals may also be blessed by Heavens, and that their glory is testimony of that: none other than Calradios would be the best example of such. These beliefs were shared by the Calradoi of the his time, who named the second Calradoi colony in his honor: Parzeonerea (known to the Wilunding as Pravend), meaning City of He Who Rules By Heaven's Will. Heavens constitute the core of Calradicós belief, and though nowadays they may seldom be invoked by senators or noblemen in their long speeches, common folk still pray to Heavens for a blessed harvest and prolonged peace.
+
+</details>
+
+## Legionaries of Sarapios Invictos
+![Imgur](https://imgur.com/NxWyqvO.jpg) 
+
+Sarapios Invictos was a commander of exceptional performance, to whom the founding of Epicrotea was honoured. He was acclaimed Invictos in his lifetime - undefeated, a most honourable title - and Divos in his afterlife - a divinity. Though the rite becoming Divos is otherwise reserved to emperors and their families, the Senate had no choice but to concede to the demands of the deceased Sarapios' followers, thousands of legionaries and officers. So it is that rather than a state formality or political manoeuvre, his worship was a natural development, as the practice first began. Followers of Sarapios see in him a second Calradios: one blessed by the holy grace of Heavens, honorbound to serve the Basileía. Indeed, the heart of Sarapios' cult can be summed to 'that which is conquered through honoured struggle is thus divinely attained'. To be one his followers is to be a legionnaire of Sarapios. 
+
+<details>
+  <summary>Divinities</summary>
+
+### Sarapios
+Anointed Divos through the influence of his legionnaires, Sarapios was an exceptional imperial commander. He is attributed the conquest of Rhotae and partially the conquest of Lageta. The city of Epicrotea was built on his honor. Being undefeated throughout his campaign, he was granted the title Invictus - undefeated -, one of the highest honors generals may achieve. Already during his lifetime, a cult around him was formed, proclaiming him a descendant of Aris, the god of war, much like Calradios. Though Calradios is still granted much honor in this cult, Sarapios is seen as a modern Calradios, a new messenger for the gods, a message written in conquest and assimilation.
+
+***
+
+### Aris
+Described by some as the 'son of Zeon', Aris is the personification of the wrath of Heavens. To him is attributed the earthquake of Amitatys, which paved the way for the legions to subdue the Palaic city. In his honour the local river and valley were named, a valley so fertile it now feeds countless citizens of the Basileía: a true blessing, earned with spilled blood. At times Aris is instead described as Heavens itself, a single entity, dissolving the dichotomy some of the flamines would call frivolous. Nevertheless, Aris is evoked by partisans of divine warfare, who legitimize their ideas with the conquest of Amitatys. Among them counts highest the legionnaires of Sarapios, naturally bound to religious violence.   
+
+***
+
+### Carsos
+A self-anointed Diktator, Carsos was a commander of Jalmarys, at the time the city established the border between the Calradoi and the Palaicoi. Despite the success of Jalmarys, which shipped many a slave and plunder to Parzeonerea, Carsos and his fellow Jalmarys citizens were lowly regarded by the imperial administration, for their manners and accent were considered 'provincial unsophistication'. Such disdain eventually led to Carsos' violent response, who staged a military coup along with his loyal legionnaires and fellow commanders. Such resolve and shower of strength granted him a place of honor with the circle of the Legionnaires of Sarapios, who understand strength is the highest virtue of Heavens.
+
+</details>
+
+## Darusosian Martyrdom
+![Imgur](https://imgur.com/1UwOkXm.jpg) 
+
+Though the Calradic Empire had long possessed an imperial cult to venerate Emperors who were deemed to be “deliverers” and “saviors” of the civilized world, during the latter years prior to the schism and inerrenegrum the practice of viewing all emperors as god-emperors had become vulgorously commonplace. It was during this period that doctrines and reforms attributed to the teenage Emperor Darusos, a figure infamously denied the rite of the divos by the generals who usurped him, were uncovered. Viewed as a divine Martyr, rebels and lesser cults throughout the Empire began to preach his teachings and claim that the divinity of the imperial line was inherent; that the rite of the divos was a formality at best or a means of vaunting false emperors to positions of divine power. Now worshiped throughout the Southern Empire and in hidden cells of far flung holdings, the Darusosian Martyrdom preach the divine mandate that enshrines the rulership of the line of Arenicos. Lay flamines, their purer superiors of the Flamines Darusosilis, collect alms and absolve the sins of petty mortal ambition to those who seek to walk the path of the Martyr.
+
+<details>
+  <summary>Divinities</summary>
+
+### Darusos
+Born in a period of relative internal peace and outward expansion, Darusos was a young emperor who allegedly sought reformations within the Calradic Empire before being betrayed by his closest generals and crucified upon a sacred fig tree in the imperial gardens of Lycaron. Those devoted to Darusos view him as having achieved the rite of the divos in his dying hours, achieving immortality and awaiting those who seek to practice his reforms in the heavenly realms.
+
+***
+
+### Zeona
+Although only as regent, Zeona was one of the few de facto Empresses of the Empire's history. Before the rise of the Republican partisans, the Calradoi realm was ruled by a legitimate line of monarchical successors - or so the defenders of monarchy say. To this day, monarchists evoke the glorious past of the Basileía, the Pethrosi going so far as claiming themselves too descendants of Zeona and thus rightful heirs to the throne. 
+
+***
+
+### Sarpea
+Sarpea of Onira, a tale still sung in the eastern front. Captured and violated, Sarpea was forcefully made consort to the Palaic chieftain of Onira. Despite her chance of revenge, she chose her son's life instead, born to her captor. Eventually, nevertheless, Sarpea lost her life to her brutal captor. Legend says her son, the half-Calradian, forsook his father in favour of his deceased mother, and brought upon him the legions that Sarpea once scattered. Her tale is one of noble motherhood, and ultimately of utmost loyalty to the empire.
+
+</details>
+
+
+## Echerionic Order
+![Imgur](https://imgur.com/MhNB5Pt.jpg) 
+
+Established after the death Echerion, the Tyrant-Slayer, the Echerionic Order is an attempt to preserve the republican values of the Calradoi, ever at the threat of self-proclaimed despots and military dictators. Echerion is attributed the slaying of Cypegos, the last of Calradoi kings in the fashion of Calradios himself. Known as a tyrant, Cypegos is thought of as a false king - a corruption of the Basileía that allowed cruel and unvirtuous men to raise to rulership. Thus, Echerion's act is considered divine inspired, for it opened the way to a prosperous future of the Basileía. After this, the body of the Senate was established: a permanent and undissolvable group of noblemen that participate in the decision making of the realm. Partisans of republicanism and the Senate flock to the Echerionic Order, and are quick to remind monarchists of the divine righteousness of the Republic.
+
+<details>
+  <summary>Divinities</summary>
+
+### Echerion
+The champion of the republican partisans, Echerion was a nobleman who slew Cypegos, the last of the Calradoi kings. Ever since, the Empire has been ruled through the Senate, a body of politically active noblemen that represent the de facto richest and most influential families of the realm. Cypegos, labeled as a tyrant, was the last to 'oppress' such families, and to this day the partisans of the Senate and republican value evoke the heroism of Echerion. The Impestoresi claim even to be the blood of Echerion, and are themselves fanatical defenders of the republic.
+
+***
+
+### Litos
+Once a prominent senator, Litos achieved the conquering and assimilation of Palaicoi tribes in the Myzeiad region. Exceptionally, this awarded the Politeia the settling of Myzea, once a fortress of the local Palaicoi. Though slain by his political rivals, Litos was a firm defender of the Senate and the Politeia, himself attempting to form a republic of his own against his rival. Despite this, his relatively peaceful assimilation of the local, warlike Palaicoi and the spread of the republican values granted him a place within the Echerionic Order, which defends above all the values of the Senate.
+
+***
+
+### Alos
+Attributed the defeat of the Dryaticoi by the shores of Diathma, Alos was a general of the Calradicós Politeia. It is said that the legions under his command slaughtered the Dryaticoi until the very shores of lake Laconis, which was painted red with the blood of the fallen. Under the inlfuence of the Senate, Alos was awarded an estate for him to retire at and govern, now known as Alosea, as well as the title Victor, meaning Conqueror. Unlike Sarapios and similar commanders, the strong influence of the Senate did not allow Alos to profit further influences at court, such that he could not attempt to claim himself rightful ruler.
 
 </details>
