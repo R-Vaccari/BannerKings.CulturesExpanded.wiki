@@ -171,13 +171,39 @@ An Yazata that takes multiple forms, including that of a planet, Veahram is most
 </details>
 
 ## Kitaab Alahan
-![Imgur](https://imgur.com/lfeDUn3.jpg) 
+![Imgur](https://imgur.com/4vZkBYH.jpg) 
 
 Kitaab Alahan, the Book of Flame, is the Nahasawi interpretation of the teachings of the Atashyasna. Through the Sarrani courts the Atashyasna was brought to the nahasan-folk by guest Mowbeds and Hirbads, who taught the young Sarrani lords about the faith of the Immortal Flame. Thus, followers of the Book believe in the Atash Amesha, the Immortal Flame, and that Asera was a wielder of the Flame's will. It is said Hatif foretold the rise of Asera under a falling star, and what is a star, if not Flame incarnate? Therefore, the Book of Flame are writtings of the Amesha Atash and the Darshi yazatas, combined with the core of Nahasawi belief centered on the prophecy of Asera. Adherents of the Qanun Aseran denounce the Kitaab Alahan as a falsehood and corruption of their faith, while followers of the Atashyasna see Asera as nothing more than another Yazata, if one at all, adored by other people. Much like the Sarrani culture itself, Kitaab Alahan is a recent product of the contact between the Darshi and the once-nomadic Nahasawi Bani that settled west of the Nahr al-Kals, and thus it finds itself in a position of contested legitimacy.
 
 <details>
   <summary>Divinities</summary>
 
+
+
+</details>
+
+## Amra Dunthanach
+![Imgur](https://imgur.com/5r9pN0S.jpg) 
+
+The poem of Dun's Hill is the long-standing folkloric tradition of the people who dwell up the Uchalion plateau. Though outsiders are wont to confuse the Amra Dunthanach as little more than tales of goblins, sprites, fairy folk and woodland monsters - the creed itself is in fact a deeply involved cultural institution meant to instill the youth of Battania with the lessons of their forebears by way of colloquial metaphor. The Brithem, law-speakers and judges, more than often related to the headmen of their village, maintain traditions whilst the women of the Bandrui preach these tales to children with the hopes of driving them to boldness and hopeful ambitions later on in life. Cattle raiding, braggadocious dueling bouts, and no small amount of criminal activity paired with lessons of mercy make up much of what is learnt by those who follow the Amra Dunthanach. Those seeking greater insight into the spiritual matters of the Battanians are more likely to be dissuaded by Brithem lawspeakers, so as not to intrude upon the more esoteric matters handled by the practitioners of the Derwyddon arts.
+
+Battaneid belief is centered around Dun, the druid-god and ancestor of the Uchalion tribes. Dun presides over Wisdom, Justice and the Otherworld - the land of the fairy-folk, who are the spirits of the Battaneid ancestors. According to the poems, one crosses the threshold of the Otherworld though the sacred lakes - Llwyn Tywal holiest of all. Thus, many a Battaneid rite involves the still water of lakes or the running water of streams, in which inhabit the water nymphs.
+
+<details>
+  <summary>Divinities</summary>
+
+### Dun
+Known as the Dark One, Dun presides over the Otherworld, the realm of the Slúag Aos Sí, also known as the fairy-folk. Dun is believed to be the godly ancestor of the Battaniaid and acts as the chief-god of the Battaneid belief. He is the master Druid, the holder of wisdom. Such is his power that storms and mountains alike bend to his will. The main gate to his realm is, of course, Llyn Tywal - the Dark Lake. Dun is known to the Battaniaid for making prophecies, and pledges of cryptic, if not deceitful, meaning. Most famous of such pledges is his words to high-queen Glanys that 'from her blood princes shall be born', when asked if hers shall be the royal lineage. Such words, although true, make no mention of the foretold deaths of her princes.
+
+***
+
+### Glanys
+Glanys was fierce in her wish to see her family rule over all Battania. For this reason she invoked Dun, the druid-god, to ask for his prophecy. She was told that 'from her blood princes shall be born'. Glanys was by blood a queen on her own right, one of the most ancient of the Battaneid high queens to be remembered, such that truth and myth blend together. Yet, tradition dictates she married five Battaneid high kings, guided by Dun's omen, in the attempt to produce a strong line of rulers. Yet, she could not know that all of her princes were doomed from birth. Nevertheless, such is her legitimacy that Dunglanys, said to be the site where Glanys performed her rite to Dun, is to this day considered the center of Battaneid kingship. To this day, some of the higher Battaneid clans claim to be from the line of Glanys.
+
+***
+
+### Ochlaigan
+Ochlaigan, the legendary Fiann blessed by the omens of Dun. Tales tell he was prophesized to defeat seven princes, each a son of Glanys. At seven different fords the slayed them, such that their spirits would follow the water into the Otherworld, fulfilling his destiny by the surroundings of Manurath. Now one of the Na Sidhfir, the fairy folk, his spirit is believed to be a source of warrior strength and destined glory. Some Battaneid clans claim to be from his line - a convenient claim for those who cannot otherwise claim to the blood of high kings and queens. Instead, they claim to be the blood of the sacred warrior, guided both by the fate of the gods and his resolve to face his enemies. Such claims, however, incite a long-standing and deep hatred betweens such clans and those that claim ancestry to Glanys, for these accuse Ochlaigan of murder.
 
 
 </details>
