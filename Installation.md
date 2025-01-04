@@ -5,7 +5,7 @@
 
 # Dependencies
 
-Bannerlord: 1.2.8  
+Bannerlord: 1.2.11  
 - [RBM](https://www.nexusmods.com/mountandblade2bannerlord/mods/791): 3.8.7 
 - [Open Source Armoury, Weaponry and Saddlery and their associated RBM patches](https://www.nexusmods.com/mountandblade2bannerlord/mods/2829)
 - Open Source Armoury: 1.17.0   
