@@ -6,7 +6,7 @@
 # Dependencies
 
 Bannerlord: 1.2.8  
-- [RBM](https://www.nexusmods.com/mountandblade2bannerlord/mods/791): 3.7.2  
+- [RBM](https://www.nexusmods.com/mountandblade2bannerlord/mods/791): 3.8.7 
 - [Open Source Armoury, Weaponry and Saddlery and their associated RBM patches](https://www.nexusmods.com/mountandblade2bannerlord/mods/2829)
 - Open Source Armoury: 1.17.0   
 - Open Source Saddlery: 1.6.0   
@@ -16,7 +16,7 @@ Bannerlord: 1.2.8
 > [!TIP]
 > OSA RBM patches are available under 'Optional' downloads of their page. All patches come in the same download.
 - [Ancient Civilizations](https://www.nexusmods.com/mountandblade2bannerlord/mods/5859): 1.3  <-------- or whatever is latest. The author deletes versions.      
-- [Orbis Terrae Armarium](https://www.nexusmods.com/mountandblade2bannerlord/mods/6473): 1.2 
+- [EOE Flavour Pack](https://www.nexusmods.com/mountandblade2bannerlord/mods/7465): 1.0.3   
 - [Historical Banners and Icons](https://www.nexusmods.com/mountandblade2bannerlord/mods/5622): 1.2.8c     
 - [Banner Kings and all its dependencies.](https://github.com/R-Vaccari/bannerlord-banner-kings#installation) **<-- READ DEPENDENCY VERSIONS.**    
 
