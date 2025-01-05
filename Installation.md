@@ -24,6 +24,9 @@ Bannerlord: 1.2.11
 > [!CAUTION]
 > Deviating from any of this instructions makes your issues INVALID and there will be no support from developers.
 
+## Suggested
+- [EOE RBM Patch](https://www.nexusmods.com/mountandblade2bannerlord/mods/7528)
+- [Ancient Civ RBM Patch](https://www.nexusmods.com/mountandblade2bannerlord/mods/6660)
 
 # Steps
 1. Install the dependencies **ACCORDING TO EACH OF THEIR OWN INSTRUCTIONS**;   
